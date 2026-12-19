@@ -27,3 +27,7 @@ serviceAccountKey.json
 # OS
 .DS_Store
 Thumbs.db
+
+
+# Large Machine Learning Models
+ai-service/models/*.joblib
