@@ -1,0 +1,1732 @@
+{
+  "elapsed_seconds": 27.42,
+  "crops_tested": 14,
+  "classes_tested": 38,
+  "total_images_tested": 114,
+  "crop_hits": 109,
+  "crop_accuracy": 0.9561,
+  "exact_class_hits": 103,
+  "exact_class_accuracy": 0.9035,
+  "per_crop_summary": {
+    "Apple": {
+      "classes": 4,
+      "tested": 12,
+      "crop_hits": 11,
+      "exact_class_hits": 11
+    },
+    "Blueberry": {
+      "classes": 1,
+      "tested": 3,
+      "crop_hits": 3,
+      "exact_class_hits": 3
+    },
+    "Cherry": {
+      "classes": 2,
+      "tested": 6,
+      "crop_hits": 6,
+      "exact_class_hits": 6
+    },
+    "Corn (Maize)": {
+      "classes": 4,
+      "tested": 12,
+      "crop_hits": 12,
+      "exact_class_hits": 12
+    },
+    "Grape": {
+      "classes": 4,
+      "tested": 12,
+      "crop_hits": 12,
+      "exact_class_hits": 12
+    },
+    "Orange": {
+      "classes": 1,
+      "tested": 3,
+      "crop_hits": 3,
+      "exact_class_hits": 3
+    },
+    "Peach": {
+      "classes": 2,
+      "tested": 6,
+      "crop_hits": 6,
+      "exact_class_hits": 6
+    },
+    "Bell Pepper": {
+      "classes": 2,
+      "tested": 6,
+      "crop_hits": 6,
+      "exact_class_hits": 6
+    },
+    "Potato": {
+      "classes": 3,
+      "tested": 9,
+      "crop_hits": 7,
+      "exact_class_hits": 7
+    },
+    "Raspberry": {
+      "classes": 1,
+      "tested": 3,
+      "crop_hits": 3,
+      "exact_class_hits": 3
+    },
+    "Soybean": {
+      "classes": 1,
+      "tested": 3,
+      "crop_hits": 3,
+      "exact_class_hits": 3
+    },
+    "Squash": {
+      "classes": 1,
+      "tested": 3,
+      "crop_hits": 2,
+      "exact_class_hits": 2
+    },
+    "Strawberry": {
+      "classes": 2,
+      "tested": 6,
+      "crop_hits": 6,
+      "exact_class_hits": 6
+    },
+    "Tomato": {
+      "classes": 10,
+      "tested": 30,
+      "crop_hits": 29,
+      "exact_class_hits": 23
+    }
+  },
+  "edge_cases": {
+    "blurry_leaf": {
+      "status": "rejected",
+      "reason_code": "too_blurry",
+      "message": "The image is too blurry. Please hold the camera steady and retake a sharp, close-up photo of the leaf.",
+      "crop": null,
+      "crop_key": null,
+      "predicted_class": null,
+      "disease": null,
+      "is_healthy": false,
+      "confidence": 0.0,
+      "top_3": [],
+      "quality": {
+        "format": "JPEG",
+        "width": 256,
+        "height": 256,
+        "laplacian_variance": 1.95,
+        "mean_luminance": 104.7,
+        "saturated_fraction": 0.0,
+        "green_fraction": 0.485,
+        "warnings": []
+      }
+    },
+    "unsupported_expected_crop": {
+      "crop_key": null,
+      "crop": null,
+      "crop_confidence": 99.13,
+      "disclaimer": "This result comes from an AI image classifier trained on lab-style leaf photos. It is decision support, not a laboratory diagnosis. Confirm with your local agricultural extension officer or a plant pathology lab before applying treatments.",
+      "thresholds": {
+        "conf_min": 0.65,
+        "margin_min": 0.15,
+        "crop_min": 0.75,
+        "ood_cos_min": 0.58
+      },
+      "ood_similarity": 0.6843,
+      "crop_verification": {
+        "expected_crop": "Rice",
+        "supported": false,
+        "matches_prediction": false,
+        "note": "'Rice' is not among the 14 supported PlantVillage crops."
+      },
+      "status": "uncertain",
+      "reason_code": "unsupported_crop",
+      "message": "'Rice' is not supported by the current model. Supported crops: Apple, Blueberry, Cherry, Corn, Grape, Orange, Peach, Bell Pepper, Potato, Raspberry, Soybean, Squash, Strawberry, Tomato.",
+      "predicted_class": null,
+      "disease": null,
+      "is_healthy": false,
+      "confidence": 91.74,
+      "top_3": [],
+      "quality": {
+        "format": "JPEG",
+        "width": 256,
+        "height": 256,
+        "laplacian_variance": 2208.95,
+        "mean_luminance": 104.8,
+        "saturated_fraction": 0.0,
+        "green_fraction": 0.466,
+        "warnings": []
+      }
+    },
+    "user_orange_fruit_photo": {
+      "status": "uncertain",
+      "reason_code": "out_of_distribution",
+      "ood_similarity": 0.4731,
+      "predicted_class": null,
+      "confidence": 81.94,
+      "warnings": [
+        "low_foliage_signal"
+      ]
+    },
+    "ood_suite": {
+      "total": 13,
+      "rejected_or_uncertain": 13,
+      "rate": 1.0,
+      "samples": [
+        {
+          "tag": "Rice___Brown_Spot",
+          "file": "Image_1.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.5263
+        },
+        {
+          "tag": "Rice___Brown_Spot",
+          "file": "Image_10.webp",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4563
+        },
+        {
+          "tag": "Rice___Brown_Spot",
+          "file": "Image_11.webp",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.545
+        },
+        {
+          "tag": "Rice___Brown_Spot",
+          "file": "Image_12.png",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4828
+        },
+        {
+          "tag": "Rice___Brown_Spot",
+          "file": "Image_13.jpeg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4278
+        },
+        {
+          "tag": "Wheat___Yellow_Rust",
+          "file": "Image_1.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4733
+        },
+        {
+          "tag": "Wheat___Yellow_Rust",
+          "file": "Image_10.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4958
+        },
+        {
+          "tag": "Wheat___Yellow_Rust",
+          "file": "Image_11.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.5342
+        },
+        {
+          "tag": "Wheat___Yellow_Rust",
+          "file": "Image_12.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4978
+        },
+        {
+          "tag": "Wheat___Yellow_Rust",
+          "file": "Image_13.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.5238
+        },
+        {
+          "tag": "screenshot_1",
+          "file": "media_1797255262379_97e7d1b3.png",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4346
+        },
+        {
+          "tag": "app_logo",
+          "file": "app_logo.jpg",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4991
+        },
+        {
+          "tag": "hero_png",
+          "file": "hero.png",
+          "status": "uncertain",
+          "reason_code": "out_of_distribution",
+          "ood_similarity": 0.4535
+        }
+      ]
+    },
+    "priority2_diseased_leaf_quality": {
+      "dark_late_blight": {
+        "status": "ok",
+        "crop": "Tomato",
+        "predicted_class": "Tomato___Late_blight",
+        "warnings": [
+          "low_light"
+        ]
+      },
+      "smooth_orange_hlb": {
+        "status": "ok",
+        "crop": "Orange",
+        "predicted_class": "Orange___Haunglongbing_(Citrus_greening)",
+        "warnings": [
+          "soft_focus"
+        ]
+      }
+    },
+    "invalid_text_status": 400,
+    "corrupt_image_status": 400,
+    "oversized_image_status": 413
+  },
+  "per_class_results": {
+    "Apple___Apple_scab": {
+      "crop": "Apple",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 2,
+      "samples": [
+        {
+          "image": "233b7aec-ccec-47a3-b5bd-27e154d7a8f7___FREC_Scab 2912.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Apple_scab",
+          "predicted_crop": "Apple",
+          "confidence": 91.74,
+          "crop_confidence": 99.13,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "53035d10-9f2b-4c90-ab75-dfde2a9af82f___FREC_Scab 2915.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Apple_scab",
+          "predicted_crop": "Apple",
+          "confidence": 99.84,
+          "crop_confidence": 99.87,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "7c83792f-d375-42fb-a5a0-1bc2cb3a8eff___FREC_Scab 2914.JPG",
+          "status": "uncertain",
+          "predicted_class": null,
+          "predicted_crop": null,
+          "confidence": 72.43,
+          "crop_confidence": 74.55,
+          "exact_class_match": false,
+          "crop_match": false
+        }
+      ]
+    },
+    "Apple___Black_rot": {
+      "crop": "Apple",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "0d17b92b-8ec2-4a00-a8ff-9daea3fed2e8___JR_FrgE.S 2915.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Black_rot",
+          "predicted_crop": "Apple",
+          "confidence": 98.84,
+          "crop_confidence": 98.9,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "6c213dbb-aa21-4334-a773-8dc69f4421d2___JR_FrgE.S 2909.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Black_rot",
+          "predicted_crop": "Apple",
+          "confidence": 93.83,
+          "crop_confidence": 95.35,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "6ce1eb43-e41c-4eb0-9440-db5a955ab7b6___JR_FrgE.S 2919.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Black_rot",
+          "predicted_crop": "Apple",
+          "confidence": 99.77,
+          "crop_confidence": 99.78,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Apple___Cedar_apple_rust": {
+      "crop": "Apple",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "39c00da9-396e-4bd3-8e4a-f701c11d4fa7___FREC_C.Rust 3907.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Cedar_apple_rust",
+          "predicted_crop": "Apple",
+          "confidence": 99.98,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "5c9da5f6-93f9-4fba-8adc-49a6392a7467___FREC_C.Rust 3909.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Cedar_apple_rust",
+          "predicted_crop": "Apple",
+          "confidence": 99.86,
+          "crop_confidence": 99.89,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "7ca50f21-d7c4-4fab-90ab-daabd7dd960d___FREC_C.Rust 3913.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___Cedar_apple_rust",
+          "predicted_crop": "Apple",
+          "confidence": 99.96,
+          "crop_confidence": 99.97,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Apple___healthy": {
+      "crop": "Apple",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "526782c6-8d24-4438-8255-37422811d33f___RS_HL 7601.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___healthy",
+          "predicted_crop": "Apple",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "62d3964c-3cc9-495c-94d5-0558f5fe3063___RS_HL 7607.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___healthy",
+          "predicted_crop": "Apple",
+          "confidence": 99.84,
+          "crop_confidence": 99.86,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "7b0dc46f-4bfd-4329-85a3-06db12434d3a___RS_HL 7603.JPG",
+          "status": "ok",
+          "predicted_class": "Apple___healthy",
+          "predicted_crop": "Apple",
+          "confidence": 99.98,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Blueberry___healthy": {
+      "crop": "Blueberry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "09db31ee-5e29-4b64-8fc8-b8bfb90bea19___RS_HL 5260.JPG",
+          "status": "ok",
+          "predicted_class": "Blueberry___healthy",
+          "predicted_crop": "Blueberry",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "3df50a52-9365-474d-a7bf-8a014b5cb342___RS_HL 5256.JPG",
+          "status": "ok",
+          "predicted_class": "Blueberry___healthy",
+          "predicted_crop": "Blueberry",
+          "confidence": 98.11,
+          "crop_confidence": 98.11,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "428176ce-c654-4167-92cd-f8b0e813d005___RS_HL 5259.JPG",
+          "status": "ok",
+          "predicted_class": "Blueberry___healthy",
+          "predicted_crop": "Blueberry",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Cherry_(including_sour)___Powdery_mildew": {
+      "crop": "Cherry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "09c9fc63-9268-4e70-97d5-c1384402fe0a___FREC_Pwd.M 4552.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___Powdery_mildew",
+          "predicted_crop": "Cherry",
+          "confidence": 99.74,
+          "crop_confidence": 99.74,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "119ee0ba-5aec-455d-9ce7-cfc7dae1b39d___FREC_Pwd.M 4542.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___Powdery_mildew",
+          "predicted_crop": "Cherry",
+          "confidence": 99.98,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "2d3bb91c-e8c9-4c1f-8823-645c3eaf9ec5___FREC_Pwd.M 4544.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___Powdery_mildew",
+          "predicted_crop": "Cherry",
+          "confidence": 99.98,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Cherry_(including_sour)___healthy": {
+      "crop": "Cherry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "6383ba62-2f58-4bf0-89f0-9a9159c25aad___JR_HL 9431.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___healthy",
+          "predicted_crop": "Cherry",
+          "confidence": 99.97,
+          "crop_confidence": 99.97,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "9711cd2a-25f1-4e08-bb70-b5443d2ed94e___JR_HL 9432.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___healthy",
+          "predicted_crop": "Cherry",
+          "confidence": 99.79,
+          "crop_confidence": 99.79,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "c376780a-87fa-4d3b-851c-ee98da3d6950___JR_HL 9430.JPG",
+          "status": "ok",
+          "predicted_class": "Cherry_(including_sour)___healthy",
+          "predicted_crop": "Cherry",
+          "confidence": 99.39,
+          "crop_confidence": 99.39,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "crop": "Corn (Maize)",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "48beb71e-555f-4510-9951-a57f7edce204___RS_GLSp 9334.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 79.53,
+          "crop_confidence": 99.96,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "07e00695-1271-4cf1-b08d-63e27969b03d___RS_GLSp 9312.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 95.59,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "bc43c710-9fa2-44a2-8420-94c71c01c2c6___RS_GLSp 7278.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 99.98,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Corn_(maize)___Common_rust_": {
+      "crop": "Corn (Maize)",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "RS_Rust 2537.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Common_rust_",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "RS_Rust 2127.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Common_rust_",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 99.98,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "RS_Rust 2384.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Common_rust_",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 96.81,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "crop": "Corn (Maize)",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "1048748e-af83-48d0-ac54-2956ba4dc2e0___RS_NLB 4024.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Northern_Leaf_Blight",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 96.54,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "7220bfaa-b955-46c6-994b-00810d0e65b3___RS_NLB 3964.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Northern_Leaf_Blight",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 95.76,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "d281dba8-6b57-4bec-9e86-4b5638f4d4dc___RS_NLB 3860.JPG",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___Northern_Leaf_Blight",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 76.3,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Corn_(maize)___healthy": {
+      "crop": "Corn (Maize)",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "ae06c7e3-e283-4359-9d98-2c97a1dd3e83___R.S_HL 8062 copy.jpg",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___healthy",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "d2cb6bf0-184a-4e5b-be04-d447f509436c___R.S_HL 7936 copy.jpg",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___healthy",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "3ff59355-b164-4a03-a51f-4c19dad684a8___R.S_HL 8198 copy 2.jpg",
+          "status": "ok",
+          "predicted_class": "Corn_(maize)___healthy",
+          "predicted_crop": "Corn (Maize)",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Grape___Black_rot": {
+      "crop": "Grape",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "091e0447-d502-43e2-a871-60251ad954ad___FAM_B.Rot 0486.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Black_rot",
+          "predicted_crop": "Grape",
+          "confidence": 99.79,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "1701d7e3-686d-4dc3-b8fe-1fb220c422fc___FAM_B.Rot 0485.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Black_rot",
+          "predicted_crop": "Grape",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "967a897e-f058-4f33-bb28-fcc57206eb4f___FAM_B.Rot 0484.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Black_rot",
+          "predicted_crop": "Grape",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "crop": "Grape",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "0b7270e2-a05c-45ea-9803-b4d3aa31ab18___FAM_B.Msls 1292.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Esca_(Black_Measles)",
+          "predicted_crop": "Grape",
+          "confidence": 86.11,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "324974f4-6058-4cc1-9af3-ceaf3bc96867___FAM_B.Msls 1294.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Esca_(Black_Measles)",
+          "predicted_crop": "Grape",
+          "confidence": 98.53,
+          "crop_confidence": 99.22,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "64f1da10-84e0-472c-a863-777e37da5f49___FAM_B.Msls 1295.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Esca_(Black_Measles)",
+          "predicted_crop": "Grape",
+          "confidence": 98.61,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "crop": "Grape",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "2632746e-bfbd-4e25-bad1-16e66e6bedfb___FAM_L.Blight 1381.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+          "predicted_crop": "Grape",
+          "confidence": 99.99,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "33489f41-ac64-4a51-85a8-0a628c128b29___FAM_L.Blight 1384.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+          "predicted_crop": "Grape",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "69641513-2bfe-4281-804d-303295c9e735___FAM_L.Blight 1382.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+          "predicted_crop": "Grape",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Grape___healthy": {
+      "crop": "Grape",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "37730143-a639-46a3-b6a5-e1385e8ae4a4___Mt.N.V_HL 9049.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___healthy",
+          "predicted_crop": "Grape",
+          "confidence": 99.63,
+          "crop_confidence": 99.64,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "8a3ee8ca-0e55-4c2d-8a43-348431c9f60d___Mt.N.V_HL 6126.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___healthy",
+          "predicted_crop": "Grape",
+          "confidence": 99.9,
+          "crop_confidence": 99.9,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "c9bc0233-38a5-4104-ae08-fec0501b28f6___Mt.N.V_HL 6068.JPG",
+          "status": "ok",
+          "predicted_class": "Grape___healthy",
+          "predicted_crop": "Grape",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+      "crop": "Orange",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "1ba773d7-e432-4559-90cc-8b008112367e___CREC_HLB 5463.JPG",
+          "status": "ok",
+          "predicted_class": "Orange___Haunglongbing_(Citrus_greening)",
+          "predicted_crop": "Orange",
+          "confidence": 99.92,
+          "crop_confidence": 99.92,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "abb130a9-d84e-4104-8568-85ae0191ebaf___CREC_HLB 5464.JPG",
+          "status": "ok",
+          "predicted_class": "Orange___Haunglongbing_(Citrus_greening)",
+          "predicted_crop": "Orange",
+          "confidence": 99.98,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "de3316a8-0640-4009-8a66-b3ff6eb8b43d___CREC_HLB 5465.JPG",
+          "status": "ok",
+          "predicted_class": "Orange___Haunglongbing_(Citrus_greening)",
+          "predicted_crop": "Orange",
+          "confidence": 99.27,
+          "crop_confidence": 99.27,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Peach___Bacterial_spot": {
+      "crop": "Peach",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "2e256ddc-3648-457b-a0a7-77bf6bc070d2___Rutg._Bact.S 1174.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___Bacterial_spot",
+          "predicted_crop": "Peach",
+          "confidence": 75.23,
+          "crop_confidence": 75.96,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "3538ef1d-9a9a-4718-aa64-c99e442a3be5___Rutg._Bact.S 1179.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___Bacterial_spot",
+          "predicted_crop": "Peach",
+          "confidence": 78.72,
+          "crop_confidence": 79.28,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "47ae9262-39b8-4368-9d5e-bb1fbdb95dbd___Rutg._Bact.S 1178.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___Bacterial_spot",
+          "predicted_crop": "Peach",
+          "confidence": 99.77,
+          "crop_confidence": 99.77,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Peach___healthy": {
+      "crop": "Peach",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "65f9c558-af8e-4346-aab7-77f7d353e75a___Rutg._HL 3665.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___healthy",
+          "predicted_crop": "Peach",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "d90453fc-d913-4778-84e0-42c9e52c4483___Rutg._HL 3664.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___healthy",
+          "predicted_crop": "Peach",
+          "confidence": 99.51,
+          "crop_confidence": 99.52,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "ef25bfe7-9733-4c6b-a0f9-c304a4e6c217___Rutg._HL 3666.JPG",
+          "status": "ok",
+          "predicted_class": "Peach___healthy",
+          "predicted_crop": "Peach",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "crop": "Bell Pepper",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "09ae534a-e931-4f83-8545-cf330dfebae9___NREC_B.Spot 9210.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___Bacterial_spot",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 98.51,
+          "crop_confidence": 98.57,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "4a1ba341-501b-4f74-879b-61a9e29a8f9a___NREC_B.Spot 9211.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___Bacterial_spot",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 99.26,
+          "crop_confidence": 99.53,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "524b0b87-2adb-409c-acd6-02327fb7a064___NREC_B.Spot 9212.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___Bacterial_spot",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 99.61,
+          "crop_confidence": 99.96,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Pepper,_bell___healthy": {
+      "crop": "Bell Pepper",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "0691ea32-a88a-4487-a92c-1159140ff880___JR_HL 7694.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___healthy",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 99.88,
+          "crop_confidence": 99.94,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "06f73502-5694-494a-b3cd-d4bf7bf75172___JR_HL 7692.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___healthy",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 99.87,
+          "crop_confidence": 99.93,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "0c102dad-d31f-469b-89d1-6fe7bf93708c___JR_HL 7689.JPG",
+          "status": "ok",
+          "predicted_class": "Pepper,_bell___healthy",
+          "predicted_crop": "Bell Pepper",
+          "confidence": 99.64,
+          "crop_confidence": 99.97,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Potato___Early_blight": {
+      "crop": "Potato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "bcf169b0-dea7-49eb-b976-4a2d1f36c574___RS_Early.B 7870.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Early_blight",
+          "predicted_crop": "Potato",
+          "confidence": 99.99,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "c74c801d-a6e5-44dc-a7e8-f3a5f39a300e___RS_Early.B 7864.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Early_blight",
+          "predicted_crop": "Potato",
+          "confidence": 99.97,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "c91060f7-f9dd-4930-ad0a-8a4a6bd803d2___RS_Early.B 7869.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Early_blight",
+          "predicted_crop": "Potato",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Potato___Late_blight": {
+      "crop": "Potato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "22d5cf8c-308f-417d-9b05-b00a0791ecef___RS_LB 4797.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Late_blight",
+          "predicted_crop": "Potato",
+          "confidence": 99.37,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "563f8e2a-0a5f-4920-aee5-ad98269c8144___RS_LB 4798.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Late_blight",
+          "predicted_crop": "Potato",
+          "confidence": 99.6,
+          "crop_confidence": 99.67,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "5fa21fbf-774d-48ec-916d-c1d7b8c11c82___RS_LB 4795.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___Late_blight",
+          "predicted_crop": "Potato",
+          "confidence": 96.21,
+          "crop_confidence": 99.8,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Potato___healthy": {
+      "crop": "Potato",
+      "tested": 3,
+      "exact_class_hits": 1,
+      "crop_hits": 1,
+      "samples": [
+        {
+          "image": "111cd9d8-4d27-4225-be9e-d29b21cf56b9___RS_HL 5419.JPG",
+          "status": "ok",
+          "predicted_class": "Potato___healthy",
+          "predicted_crop": "Potato",
+          "confidence": 81.22,
+          "crop_confidence": 81.29,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "1b434c52-7be4-40c4-90d5-13220f1a3eba___RS_HL 5418.JPG",
+          "status": "uncertain",
+          "predicted_class": null,
+          "predicted_crop": null,
+          "confidence": 73.71,
+          "crop_confidence": 73.71,
+          "exact_class_match": false,
+          "crop_match": false
+        },
+        {
+          "image": "3a00204c-5e53-4e5d-95a6-f8819031744e___RS_HL 5420.JPG",
+          "status": "ok",
+          "predicted_class": "Soybean___healthy",
+          "predicted_crop": "Soybean",
+          "confidence": 77.43,
+          "crop_confidence": 77.43,
+          "exact_class_match": false,
+          "crop_match": false
+        }
+      ]
+    },
+    "Raspberry___healthy": {
+      "crop": "Raspberry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "1b2fb65b-bfe9-43dc-940a-50a32b9a421f___Mary_HL 6317.JPG",
+          "status": "ok",
+          "predicted_class": "Raspberry___healthy",
+          "predicted_crop": "Raspberry",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "67cff824-a58b-40c3-93a2-7dead429b1f0___Mary_HL 6322.JPG",
+          "status": "ok",
+          "predicted_class": "Raspberry___healthy",
+          "predicted_crop": "Raspberry",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "6c2e049f-38c9-42c5-864f-613e6e12d59e___Mary_HL 6318.JPG",
+          "status": "ok",
+          "predicted_class": "Raspberry___healthy",
+          "predicted_crop": "Raspberry",
+          "confidence": 99.65,
+          "crop_confidence": 99.65,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Soybean___healthy": {
+      "crop": "Soybean",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "1988b49c-e5f9-4239-abc6-3e9f6cbd8edb___RS_HL 5449.JPG",
+          "status": "ok",
+          "predicted_class": "Soybean___healthy",
+          "predicted_crop": "Soybean",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "22c48c7b-8895-4ed3-b14d-fae43f3fc442___RS_HL 5447.JPG",
+          "status": "ok",
+          "predicted_class": "Soybean___healthy",
+          "predicted_crop": "Soybean",
+          "confidence": 99.95,
+          "crop_confidence": 99.95,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "8a5628b5-6c93-401a-b6f4-df947653511d___RS_HL 5446.JPG",
+          "status": "ok",
+          "predicted_class": "Soybean___healthy",
+          "predicted_crop": "Soybean",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Squash___Powdery_mildew": {
+      "crop": "Squash",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 2,
+      "samples": [
+        {
+          "image": "f7fc8abe-039a-499b-8aad-cb82a7c26798___MD_Powd.M 0045.JPG",
+          "status": "ok",
+          "predicted_class": "Squash___Powdery_mildew",
+          "predicted_crop": "Squash",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "5e6d68e8-611c-469a-82f3-488543b71334___UMD_Powd.M 0149.JPG",
+          "status": "ok",
+          "predicted_class": "Squash___Powdery_mildew",
+          "predicted_crop": "Squash",
+          "confidence": 99.91,
+          "crop_confidence": 99.91,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "db28f22d-b2ae-4d00-af2e-a2011d8721f6___MD_Powd.M 1000.JPG",
+          "status": "uncertain",
+          "predicted_class": null,
+          "predicted_crop": null,
+          "confidence": 62.82,
+          "crop_confidence": 62.82,
+          "exact_class_match": false,
+          "crop_match": false
+        }
+      ]
+    },
+    "Strawberry___Leaf_scorch": {
+      "crop": "Strawberry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "296adf3c-b653-413d-b092-7c68e064a758___RS_L.Scorch 0148.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___Leaf_scorch",
+          "predicted_crop": "Strawberry",
+          "confidence": 98.65,
+          "crop_confidence": 98.65,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "09b06335-77d4-465f-936e-7de45a4c2ae1___RS_L.Scorch 0841.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___Leaf_scorch",
+          "predicted_crop": "Strawberry",
+          "confidence": 93.9,
+          "crop_confidence": 93.9,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "08a36568-798d-4e2e-a1a9-6341bee5d0e3___RS_L.Scorch 1494.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___Leaf_scorch",
+          "predicted_crop": "Strawberry",
+          "confidence": 99.55,
+          "crop_confidence": 99.55,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Strawberry___healthy": {
+      "crop": "Strawberry",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "1b250776-ccb2-49b9-9964-a729567f60b9___RS_HL 2205.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___healthy",
+          "predicted_crop": "Strawberry",
+          "confidence": 99.97,
+          "crop_confidence": 99.97,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "930e633e-e66c-4a7c-ad3d-1a3c7666c176___RS_HL 2210.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___healthy",
+          "predicted_crop": "Strawberry",
+          "confidence": 99.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "bf2896d7-8289-4198-ae01-c8870ccda768___RS_HL 2204.JPG",
+          "status": "ok",
+          "predicted_class": "Strawberry___healthy",
+          "predicted_crop": "Strawberry",
+          "confidence": 99.98,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Bacterial_spot": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "2f946796-28fd-458c-a2a1-93c7a946c829___GCREC_Bact.Sp 6090.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Bacterial_spot",
+          "predicted_crop": "Tomato",
+          "confidence": 83.35,
+          "crop_confidence": 99.81,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "68bc253e-0c0f-4180-8f86-13048c04b26e___GCREC_Bact.Sp 6088.JPG",
+          "status": "crop_only",
+          "predicted_class": null,
+          "predicted_crop": "Tomato",
+          "confidence": 52.63,
+          "crop_confidence": 94.34,
+          "exact_class_match": false,
+          "crop_match": true
+        },
+        {
+          "image": "7b364fcb-622e-40fd-92fe-aec01682497e___GCREC_Bact.Sp 6087.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Bacterial_spot",
+          "predicted_crop": "Tomato",
+          "confidence": 79.44,
+          "crop_confidence": 95.33,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Early_blight": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "24455ffa-8700-475c-8b4e-a7775f40ad3f___RS_Erly.B 8365.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Early_blight",
+          "predicted_crop": "Tomato",
+          "confidence": 96.13,
+          "crop_confidence": 99.65,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "3198b703-d5d5-46e9-9b8f-399d5531b5c4___RS_Erly.B 8364.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Early_blight",
+          "predicted_crop": "Tomato",
+          "confidence": 73.09,
+          "crop_confidence": 92.1,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "4490b039-427d-414c-836d-a1fda6c1ad49___RS_Erly.B 8369.JPG",
+          "status": "crop_only",
+          "predicted_class": null,
+          "predicted_crop": "Tomato",
+          "confidence": 54.32,
+          "crop_confidence": 78.4,
+          "exact_class_match": false,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Late_blight": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 2,
+      "samples": [
+        {
+          "image": "28130e0a-20fa-47bb-a995-74933946ff2f___GHLB_PS Leaf 24.4 Day 13.jpg",
+          "status": "ok",
+          "predicted_class": "Tomato___Late_blight",
+          "predicted_crop": "Tomato",
+          "confidence": 100.0,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "cf0469e3-6a8c-4d3b-a1d3-43b99619b472___GHLB2 Leaf 8699.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Late_blight",
+          "predicted_crop": "Tomato",
+          "confidence": 99.99,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "772e3007-0263-45ec-b7f2-fd283d3fcd90___RS_Late.B 5578.JPG",
+          "status": "uncertain",
+          "predicted_class": null,
+          "predicted_crop": null,
+          "confidence": 58.06,
+          "crop_confidence": 69.55,
+          "exact_class_match": false,
+          "crop_match": false
+        }
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "924b52ad-82dd-4562-94b6-5a5a9e41e81c___Crnl_L.Mold 9110.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Leaf_Mold",
+          "predicted_crop": "Tomato",
+          "confidence": 98.59,
+          "crop_confidence": 99.96,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "a639c56d-f9e3-4f22-b21b-5a19e027d30b___Crnl_L.Mold 9108.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Leaf_Mold",
+          "predicted_crop": "Tomato",
+          "confidence": 99.41,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "b1f8ad0b-b955-4e6e-b789-a856effaa990___Crnl_L.Mold 9109.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Leaf_Mold",
+          "predicted_crop": "Tomato",
+          "confidence": 98.97,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "ee87e5d3-617f-4530-98ec-18a8ed9ee425___Keller.St_CG 1998.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Septoria_leaf_spot",
+          "predicted_crop": "Tomato",
+          "confidence": 89.1,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "22b43447-5aed-4a33-ba5c-d422d6f6bbce___JR_Sept.L.S 8421.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Septoria_leaf_spot",
+          "predicted_crop": "Tomato",
+          "confidence": 87.31,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "30da823e-3ffd-4ccb-a10f-680a232ae284___Matt.S_CG 2756.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Septoria_leaf_spot",
+          "predicted_crop": "Tomato",
+          "confidence": 94.22,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 2,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "264feee4-5e1c-4bd4-94d8-7b27da8940d7___Com.G_SpM_FL 1613.JPG",
+          "status": "crop_only",
+          "predicted_class": null,
+          "predicted_crop": "Tomato",
+          "confidence": 41.91,
+          "crop_confidence": 99.91,
+          "exact_class_match": false,
+          "crop_match": true
+        },
+        {
+          "image": "9210af52-11b5-4c66-9772-876c52c2d3cc___Com.G_SpM_FL 1614.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Spider_mites Two-spotted_spider_mite",
+          "predicted_crop": "Tomato",
+          "confidence": 88.86,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "97d91e39-2c36-44ee-b9a6-a8601153abca___Com.G_SpM_FL 1615.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Spider_mites Two-spotted_spider_mite",
+          "predicted_crop": "Tomato",
+          "confidence": 92.99,
+          "crop_confidence": 99.99,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Target_Spot": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 0,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "cb10054a-6051-42da-8e90-7172d792c44d___Com.G_TgS_FL 1043.JPG",
+          "status": "crop_only",
+          "predicted_class": null,
+          "predicted_crop": "Tomato",
+          "confidence": 60.13,
+          "crop_confidence": 99.95,
+          "exact_class_match": false,
+          "crop_match": true
+        },
+        {
+          "image": "644c29d3-1aa8-456e-9eb3-825ac4d6eead___Com.G_TgS_FL 0796.JPG",
+          "status": "crop_only",
+          "predicted_class": null,
+          "predicted_crop": "Tomato",
+          "confidence": 56.07,
+          "crop_confidence": 97.82,
+          "exact_class_match": false,
+          "crop_match": true
+        },
+        {
+          "image": "da0e1f6d-8daa-4ca4-9776-08ce115d3d04___Com.G_TgS_FL 9680.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Spider_mites Two-spotted_spider_mite",
+          "predicted_crop": "Tomato",
+          "confidence": 98.53,
+          "crop_confidence": 100.0,
+          "exact_class_match": false,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "f3d78cbf-b3dd-431f-aace-ea35602e4095___UF.GRC_YLCV_Lab 03151.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          "predicted_crop": "Tomato",
+          "confidence": 99.96,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "d70b74cb-5b1d-4ce1-868c-01825007c9f7___UF.GRC_YLCV_Lab 09352.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          "predicted_crop": "Tomato",
+          "confidence": 99.89,
+          "crop_confidence": 99.91,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "2a5913c5-0fda-489c-b998-edbf96dd40b8___YLCV_NREC 2472.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          "predicted_crop": "Tomato",
+          "confidence": 99.93,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "12f82f12-23f5-4edc-82d7-8bc3ee6f4848___PSU_CG 2373.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_mosaic_virus",
+          "predicted_crop": "Tomato",
+          "confidence": 97.79,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "bdcbce9a-e672-47e2-97d0-1b4e7e57f188___PSU_CG 2403.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_mosaic_virus",
+          "predicted_crop": "Tomato",
+          "confidence": 99.96,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "b386eecb-c3b8-4b92-8352-b3b687c2db15___PSU_CG 2236.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___Tomato_mosaic_virus",
+          "predicted_crop": "Tomato",
+          "confidence": 99.94,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    },
+    "Tomato___healthy": {
+      "crop": "Tomato",
+      "tested": 3,
+      "exact_class_hits": 3,
+      "crop_hits": 3,
+      "samples": [
+        {
+          "image": "87a77f4d-38bd-42dc-bdd3-5f2a1fa95ca7___GH_HL Leaf 469.3.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___healthy",
+          "predicted_crop": "Tomato",
+          "confidence": 99.37,
+          "crop_confidence": 99.97,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "7f5c8018-c4c3-4471-aa30-defe910ea3d9___GH_HL Leaf 444.1.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___healthy",
+          "predicted_crop": "Tomato",
+          "confidence": 99.76,
+          "crop_confidence": 99.98,
+          "exact_class_match": true,
+          "crop_match": true
+        },
+        {
+          "image": "5fdf7f4f-4847-4492-bda8-01995d192e75___GH_HL Leaf 405.JPG",
+          "status": "ok",
+          "predicted_class": "Tomato___healthy",
+          "predicted_crop": "Tomato",
+          "confidence": 99.99,
+          "crop_confidence": 100.0,
+          "exact_class_match": true,
+          "crop_match": true
+        }
+      ]
+    }
+  }
+}

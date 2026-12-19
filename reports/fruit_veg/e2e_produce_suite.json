@@ -1,0 +1,130 @@
+{
+  "total_tested": 84,
+  "produce_hits": 72,
+  "produce_acc": 0.8571,
+  "exact_hits": 71,
+  "exact_acc": 0.8452,
+  "statuses": {
+    "ok": 72,
+    "produce_only": 0,
+    "uncertain": 12,
+    "rejected": 0
+  },
+  "accepted_ok_exact_acc": 0.9861,
+  "ood_pipeline_rejected": "40/41",
+  "ood_pipeline_reject_rate": 0.9756,
+  "per_produce": {
+    "Apple": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Banana": {
+      "tested": 6,
+      "prod_hits": 6,
+      "exact_hits": 6,
+      "ok": 6,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "Bell Pepper": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Carrot": {
+      "tested": 6,
+      "prod_hits": 4,
+      "exact_hits": 4,
+      "ok": 4,
+      "uncertain": 2,
+      "rejected": 0
+    },
+    "Cucumber": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Grape": {
+      "tested": 6,
+      "prod_hits": 6,
+      "exact_hits": 5,
+      "ok": 6,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "Guava": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Jujube": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Mango": {
+      "tested": 6,
+      "prod_hits": 6,
+      "exact_hits": 6,
+      "ok": 6,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "Orange": {
+      "tested": 6,
+      "prod_hits": 6,
+      "exact_hits": 6,
+      "ok": 6,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "Pomegranate": {
+      "tested": 6,
+      "prod_hits": 5,
+      "exact_hits": 5,
+      "ok": 5,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "Potato": {
+      "tested": 6,
+      "prod_hits": 4,
+      "exact_hits": 4,
+      "ok": 4,
+      "uncertain": 2,
+      "rejected": 0
+    },
+    "Strawberry": {
+      "tested": 6,
+      "prod_hits": 6,
+      "exact_hits": 6,
+      "ok": 6,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "Tomato": {
+      "tested": 6,
+      "prod_hits": 4,
+      "exact_hits": 4,
+      "ok": 4,
+      "uncertain": 2,
+      "rejected": 0
+    }
+  }
+}

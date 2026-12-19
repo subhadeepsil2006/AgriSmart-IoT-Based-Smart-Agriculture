@@ -1,0 +1,340 @@
+{
+  "elapsed_seconds": 189.06,
+  "license_metadata": {
+    "source": "https://www.kaggle.com/dsv/8463025",
+    "kaggle_ref": "muhammad0subhan/fruit-and-vegetable-disease-healthy-vs-rotten",
+    "title": "Fruit and Vegetable Disease (Healthy vs Rotten)",
+    "owner": "Muhammad Subhan",
+    "license": "CC0: Public Domain",
+    "last_updated": "2024-05-20T03:36:53.233Z",
+    "usability_rating": 0.875
+  },
+  "non_image_files": [],
+  "num_class_folders": 28,
+  "class_folders": [
+    "Apple__Healthy",
+    "Apple__Rotten",
+    "Banana__Healthy",
+    "Banana__Rotten",
+    "Bellpepper__Healthy",
+    "Bellpepper__Rotten",
+    "Carrot__Healthy",
+    "Carrot__Rotten",
+    "Cucumber__Healthy",
+    "Cucumber__Rotten",
+    "Grape__Healthy",
+    "Grape__Rotten",
+    "Guava__Healthy",
+    "Guava__Rotten",
+    "Jujube__Healthy",
+    "Jujube__Rotten",
+    "Mango__Healthy",
+    "Mango__Rotten",
+    "Orange__Healthy",
+    "Orange__Rotten",
+    "Pomegranate__Healthy",
+    "Pomegranate__Rotten",
+    "Potato__Healthy",
+    "Potato__Rotten",
+    "Strawberry__Healthy",
+    "Strawberry__Rotten",
+    "Tomato__Healthy",
+    "Tomato__Rotten"
+  ],
+  "total_files": 29291,
+  "valid_images": 29291,
+  "corrupted_images": 0,
+  "corrupted_samples": [],
+  "exact_sha256_duplicate_groups": 1768,
+  "exact_sha256_redundant_copies": 1776,
+  "cross_class_sha256_conflicts": 2,
+  "exact_dhash_redundant_copies": 3141,
+  "formats": {
+    "JPEG": 17046,
+    "PNG": 12227,
+    "WEBP": 17,
+    "MPO": 1
+  },
+  "per_class": [
+    {
+      "class_folder": "Apple__Healthy",
+      "total_files": 2438,
+      "valid_images": 2438,
+      "corrupted_images": 0,
+      "unique_sha256": 2432,
+      "unique_dhash": 2288,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Apple__Rotten",
+      "total_files": 2930,
+      "valid_images": 2930,
+      "corrupted_images": 0,
+      "unique_sha256": 2930,
+      "unique_dhash": 2708,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Banana__Healthy",
+      "total_files": 2000,
+      "valid_images": 2000,
+      "corrupted_images": 0,
+      "unique_sha256": 1999,
+      "unique_dhash": 1992,
+      "min_width": 174,
+      "min_height": 128
+    },
+    {
+      "class_folder": "Banana__Rotten",
+      "total_files": 2800,
+      "valid_images": 2800,
+      "corrupted_images": 0,
+      "unique_sha256": 2793,
+      "unique_dhash": 2719,
+      "min_width": 168,
+      "min_height": 177
+    },
+    {
+      "class_folder": "Bellpepper__Healthy",
+      "total_files": 611,
+      "valid_images": 611,
+      "corrupted_images": 0,
+      "unique_sha256": 600,
+      "unique_dhash": 567,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Bellpepper__Rotten",
+      "total_files": 591,
+      "valid_images": 591,
+      "corrupted_images": 0,
+      "unique_sha256": 547,
+      "unique_dhash": 517,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Carrot__Healthy",
+      "total_files": 620,
+      "valid_images": 620,
+      "corrupted_images": 0,
+      "unique_sha256": 610,
+      "unique_dhash": 568,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Carrot__Rotten",
+      "total_files": 580,
+      "valid_images": 580,
+      "corrupted_images": 0,
+      "unique_sha256": 508,
+      "unique_dhash": 483,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Cucumber__Healthy",
+      "total_files": 608,
+      "valid_images": 608,
+      "corrupted_images": 0,
+      "unique_sha256": 591,
+      "unique_dhash": 450,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Cucumber__Rotten",
+      "total_files": 593,
+      "valid_images": 593,
+      "corrupted_images": 0,
+      "unique_sha256": 576,
+      "unique_dhash": 444,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Grape__Healthy",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 491,
+      "min_height": 403
+    },
+    {
+      "class_folder": "Grape__Rotten",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 251,
+      "min_height": 358
+    },
+    {
+      "class_folder": "Guava__Healthy",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 815,
+      "min_height": 869
+    },
+    {
+      "class_folder": "Guava__Rotten",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 199,
+      "min_width": 484,
+      "min_height": 466
+    },
+    {
+      "class_folder": "Jujube__Healthy",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 433,
+      "min_height": 433
+    },
+    {
+      "class_folder": "Jujube__Rotten",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 420,
+      "min_height": 365
+    },
+    {
+      "class_folder": "Mango__Healthy",
+      "total_files": 1813,
+      "valid_images": 1813,
+      "corrupted_images": 0,
+      "unique_sha256": 1429,
+      "unique_dhash": 1406,
+      "min_width": 224,
+      "min_height": 224
+    },
+    {
+      "class_folder": "Mango__Rotten",
+      "total_files": 2247,
+      "valid_images": 2247,
+      "corrupted_images": 0,
+      "unique_sha256": 1764,
+      "unique_dhash": 1731,
+      "min_width": 109,
+      "min_height": 116
+    },
+    {
+      "class_folder": "Orange__Healthy",
+      "total_files": 2075,
+      "valid_images": 2075,
+      "corrupted_images": 0,
+      "unique_sha256": 2051,
+      "unique_dhash": 1982,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Orange__Rotten",
+      "total_files": 2186,
+      "valid_images": 2186,
+      "corrupted_images": 0,
+      "unique_sha256": 2156,
+      "unique_dhash": 2085,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Pomegranate__Healthy",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 1369,
+      "min_height": 1381
+    },
+    {
+      "class_folder": "Pomegranate__Rotten",
+      "total_files": 200,
+      "valid_images": 200,
+      "corrupted_images": 0,
+      "unique_sha256": 200,
+      "unique_dhash": 200,
+      "min_width": 295,
+      "min_height": 301
+    },
+    {
+      "class_folder": "Potato__Healthy",
+      "total_files": 615,
+      "valid_images": 615,
+      "corrupted_images": 0,
+      "unique_sha256": 610,
+      "unique_dhash": 529,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Potato__Rotten",
+      "total_files": 585,
+      "valid_images": 585,
+      "corrupted_images": 0,
+      "unique_sha256": 564,
+      "unique_dhash": 503,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Strawberry__Healthy",
+      "total_files": 1603,
+      "valid_images": 1603,
+      "corrupted_images": 0,
+      "unique_sha256": 1271,
+      "unique_dhash": 1205,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Strawberry__Rotten",
+      "total_files": 1596,
+      "valid_images": 1596,
+      "corrupted_images": 0,
+      "unique_sha256": 1310,
+      "unique_dhash": 1285,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Tomato__Healthy",
+      "total_files": 604,
+      "valid_images": 604,
+      "corrupted_images": 0,
+      "unique_sha256": 602,
+      "unique_dhash": 601,
+      "min_width": 100,
+      "min_height": 100
+    },
+    {
+      "class_folder": "Tomato__Rotten",
+      "total_files": 596,
+      "valid_images": 596,
+      "corrupted_images": 0,
+      "unique_sha256": 574,
+      "unique_dhash": 530,
+      "min_width": 80,
+      "min_height": 95
+    }
+  ]
+}

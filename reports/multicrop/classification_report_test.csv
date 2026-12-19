@@ -1,0 +1,39 @@
+class_name,crop,disease,precision,recall,f1,support
+Apple___Apple_scab,Apple,Apple scab,0.9474,0.9474,0.9474,57
+Apple___Black_rot,Apple,Black rot,0.9,0.9545,0.9265,66
+Apple___Cedar_apple_rust,Apple,Cedar apple rust,0.9032,1.0,0.9492,28
+Apple___healthy,Apple,healthy,0.9747,0.9448,0.9595,163
+Blueberry___healthy,Blueberry,healthy,0.9937,0.9812,0.9874,160
+Cherry_(including_sour)___Powdery_mildew,Cherry (including sour),Powdery mildew,0.9794,0.9694,0.9744,98
+Cherry_(including_sour)___healthy,Cherry (including sour),healthy,0.954,1.0,0.9765,83
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize),Cercospora leaf spot Gray leaf spot,0.8043,0.7255,0.7629,51
+Corn_(maize)___Common_rust_,Corn (maize),Common rust,1.0,0.9748,0.9872,119
+Corn_(maize)___Northern_Leaf_Blight,Corn (maize),Northern Leaf Blight,0.8411,0.9184,0.878,98
+Corn_(maize)___healthy,Corn (maize),healthy,1.0,1.0,1.0,116
+Grape___Black_rot,Grape,Black rot,0.95,0.95,0.95,120
+Grape___Esca_(Black_Measles),Grape,Esca (Black Measles),0.9437,0.9571,0.9504,140
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape,Leaf blight (Isariopsis Leaf Spot),1.0,0.963,0.9811,108
+Grape___healthy,Grape,healthy,1.0,1.0,1.0,42
+Orange___Haunglongbing_(Citrus_greening),Orange,Haunglongbing (Citrus greening),0.9979,0.9959,0.9969,484
+Peach___Bacterial_spot,Peach,Bacterial spot,0.9953,0.9214,0.9569,229
+Peach___healthy,Peach,healthy,0.7358,1.0,0.8478,39
+"Pepper,_bell___Bacterial_spot","Pepper, bell",Bacterial spot,0.9167,0.9649,0.9402,114
+"Pepper,_bell___healthy","Pepper, bell",healthy,0.9162,0.9808,0.9474,156
+Potato___Early_blight,Potato,Early blight,0.9394,0.93,0.9347,100
+Potato___Late_blight,Potato,Late blight,0.8679,0.92,0.8932,100
+Potato___healthy,Potato,healthy,0.5652,0.8125,0.6667,16
+Raspberry___healthy,Raspberry,healthy,1.0,0.9773,0.9885,44
+Soybean___healthy,Soybean,healthy,0.987,0.969,0.9779,548
+Squash___Powdery_mildew,Squash,Powdery mildew,1.0,1.0,1.0,184
+Strawberry___Leaf_scorch,Strawberry,Leaf scorch,1.0,0.9843,0.9921,127
+Strawberry___healthy,Strawberry,healthy,1.0,1.0,1.0,48
+Tomato___Bacterial_spot,Tomato,Bacterial spot,0.9249,0.9292,0.9271,212
+Tomato___Early_blight,Tomato,Early blight,0.6471,0.6667,0.6567,99
+Tomato___Late_blight,Tomato,Late blight,0.9427,0.7872,0.858,188
+Tomato___Leaf_Mold,Tomato,Leaf Mold,0.7132,0.9583,0.8178,96
+Tomato___Septoria_leaf_spot,Tomato,Septoria leaf spot,0.9158,0.8657,0.89,201
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato,Spider mites Two-spotted spider mite,0.713,0.9464,0.8133,168
+Tomato___Target_Spot,Tomato,Target Spot,0.7917,0.6786,0.7308,140
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato Yellow Leaf Curl Virus,0.9941,0.9479,0.9704,537
+Tomato___Tomato_mosaic_virus,Tomato,Tomato mosaic virus,0.6271,1.0,0.7708,37
+Tomato___healthy,Tomato,healthy,0.9835,0.7346,0.841,162

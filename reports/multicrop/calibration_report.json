@@ -1,0 +1,284 @@
+{
+  "elapsed_seconds": 124.4,
+  "validation_accuracy": 0.92802338326635,
+  "validation_macro_f1": 0.9115301613265683,
+  "validation_crop_level": {
+    "crop_accuracy_flat": 0.9839240043843624,
+    "crop_accuracy_marginal": 0.984106686152722,
+    "class_accuracy_flat": 0.92802338326635,
+    "class_accuracy_hierarchical": 0.927658019729631,
+    "crops": [
+      "Apple",
+      "Blueberry",
+      "Cherry_(including_sour)",
+      "Corn_(maize)",
+      "Grape",
+      "Orange",
+      "Peach",
+      "Pepper,_bell",
+      "Potato",
+      "Raspberry",
+      "Soybean",
+      "Squash",
+      "Strawberry",
+      "Tomato"
+    ]
+  },
+  "quality_stats": {
+    "n_sampled": 570,
+    "laplacian_p01": 44.11,
+    "laplacian_p05": 215.38,
+    "laplacian_median": 4058.64,
+    "luminance_p01": 80.84,
+    "luminance_p99": 188.49,
+    "saturated_p99": 0.0092
+  },
+  "chosen_thresholds": {
+    "crop_min": 0.75,
+    "conf_min": 0.65,
+    "margin_min": 0.15,
+    "quality": {
+      "blur_laplacian_var_min": 20.0,
+      "dark_mean_max": 20.0,
+      "bright_saturated_frac_max": 0.45
+    }
+  },
+  "sweep": [
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.6,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9277,
+      "val_ok_accuracy": 0.9575,
+      "val_crop_only_rate": 0.0501,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.6,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9277,
+      "val_ok_accuracy": 0.9575,
+      "val_crop_only_rate": 0.0501,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.65,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9127,
+      "val_ok_accuracy": 0.9626,
+      "val_crop_only_rate": 0.065,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.65,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9127,
+      "val_ok_accuracy": 0.9626,
+      "val_crop_only_rate": 0.065,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.7,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.8948,
+      "val_ok_accuracy": 0.9694,
+      "val_crop_only_rate": 0.0829,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.7,
+      "conf_min": 0.7,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.8948,
+      "val_ok_accuracy": 0.9694,
+      "val_crop_only_rate": 0.0829,
+      "val_uncertain_rate": 0.0223
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.6,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9227,
+      "val_ok_accuracy": 0.959,
+      "val_crop_only_rate": 0.0495,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.6,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9227,
+      "val_ok_accuracy": 0.959,
+      "val_crop_only_rate": 0.0495,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.65,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9079,
+      "val_ok_accuracy": 0.9642,
+      "val_crop_only_rate": 0.0643,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.65,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9079,
+      "val_ok_accuracy": 0.9642,
+      "val_crop_only_rate": 0.0643,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.7,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.8906,
+      "val_ok_accuracy": 0.9709,
+      "val_crop_only_rate": 0.0817,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.75,
+      "conf_min": 0.7,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.8906,
+      "val_ok_accuracy": 0.9709,
+      "val_crop_only_rate": 0.0817,
+      "val_uncertain_rate": 0.0278
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.6,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9165,
+      "val_ok_accuracy": 0.9595,
+      "val_crop_only_rate": 0.0482,
+      "val_uncertain_rate": 0.0353
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.6,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9165,
+      "val_ok_accuracy": 0.9595,
+      "val_crop_only_rate": 0.0482,
+      "val_uncertain_rate": 0.0353
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.65,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.9021,
+      "val_ok_accuracy": 0.9648,
+      "val_crop_only_rate": 0.0627,
+      "val_uncertain_rate": 0.0353
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.65,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.9021,
+      "val_ok_accuracy": 0.9648,
+      "val_crop_only_rate": 0.0627,
+      "val_uncertain_rate": 0.0353
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.7,
+      "margin_min": 0.15,
+      "val_ok_coverage": 0.8853,
+      "val_ok_accuracy": 0.9713,
+      "val_crop_only_rate": 0.0795,
+      "val_uncertain_rate": 0.0353
+    },
+    {
+      "crop_min": 0.8,
+      "conf_min": 0.7,
+      "margin_min": 0.2,
+      "val_ok_coverage": 0.8853,
+      "val_ok_accuracy": 0.9713,
+      "val_crop_only_rate": 0.0795,
+      "val_uncertain_rate": 0.0353
+    }
+  ],
+  "ood_probe": [
+    {
+      "source": "Rice___Brown_Spot",
+      "file": "Image_1.jpg",
+      "max_crop_prob": 0.9558,
+      "max_class_prob": 0.6532,
+      "top_class": "Tomato___Early_blight",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "Rice___Brown_Spot",
+      "file": "Image_10.webp",
+      "max_crop_prob": 0.5213,
+      "max_class_prob": 0.4502,
+      "top_class": "Corn_(maize)___healthy",
+      "caught_by_thresholds": true
+    },
+    {
+      "source": "Rice___Brown_Spot",
+      "file": "Image_11.webp",
+      "max_crop_prob": 0.3847,
+      "max_class_prob": 0.2969,
+      "top_class": "Peach___Bacterial_spot",
+      "caught_by_thresholds": true
+    },
+    {
+      "source": "Rice___Brown_Spot",
+      "file": "Image_12.png",
+      "max_crop_prob": 0.7546,
+      "max_class_prob": 0.7314,
+      "top_class": "Corn_(maize)___healthy",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "Wheat___Yellow_Rust",
+      "file": "Image_1.jpg",
+      "max_crop_prob": 0.9791,
+      "max_class_prob": 0.9775,
+      "top_class": "Corn_(maize)___healthy",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "Wheat___Yellow_Rust",
+      "file": "Image_10.jpg",
+      "max_crop_prob": 0.9631,
+      "max_class_prob": 0.9529,
+      "top_class": "Corn_(maize)___healthy",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "Wheat___Yellow_Rust",
+      "file": "Image_11.jpg",
+      "max_crop_prob": 0.9234,
+      "max_class_prob": 0.9012,
+      "top_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "Wheat___Yellow_Rust",
+      "file": "Image_12.jpg",
+      "max_crop_prob": 0.9416,
+      "max_class_prob": 0.8846,
+      "top_class": "Corn_(maize)___healthy",
+      "caught_by_thresholds": false
+    },
+    {
+      "source": "user_orange_fruit_photo",
+      "file": "media_1797258772021_d51c3306.jpg",
+      "max_crop_prob": 0.957,
+      "max_class_prob": 0.8194,
+      "top_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "caught_by_thresholds": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+--- HEALTHZ ---
+HTTPSConnectionPool(host='smartagri-ai.onrender.com', port=443): Read timed out. (read timeout=10)
+
+--- PREDICT: https://smartagri-ai.onrender.com/predict/plant-disease ---
+HTTPSConnectionPool(host='smartagri-ai.onrender.com', port=443): Read timed out. (read timeout=180)
+
+--- PREDICT: https://smartagri-o2gw.onrender.com/api/predict/plant-disease ---

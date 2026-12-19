@@ -1,0 +1,333 @@
+{
+  "note": "Perturbations evaluate orientation, phone framing, brightness, distance & resolution on held-out split samples; external section evaluates actual smartphone/field photos present on disk.",
+  "leaf_originals": [
+    {
+      "expected_class": "Potato___Late_blight",
+      "status": "ok",
+      "crop": "Potato",
+      "disease": "Potato late blight",
+      "confidence": 99.37,
+      "ood_similarity": 0.7673
+    },
+    {
+      "expected_class": "Potato___Early_blight",
+      "status": "ok",
+      "crop": "Potato",
+      "disease": "Potato early blight",
+      "confidence": 99.99,
+      "ood_similarity": 0.7503
+    },
+    {
+      "expected_class": "Tomato___Early_blight",
+      "status": "ok",
+      "crop": "Tomato",
+      "disease": "Tomato early blight",
+      "confidence": 95.29,
+      "ood_similarity": 0.695
+    },
+    {
+      "expected_class": "Tomato___healthy",
+      "status": "ok",
+      "crop": "Tomato",
+      "disease": "Healthy",
+      "confidence": 99.45,
+      "ood_similarity": 0.7538
+    },
+    {
+      "expected_class": "Apple___Black_rot",
+      "status": "ok",
+      "crop": "Apple",
+      "disease": "Apple black rot",
+      "confidence": 98.96,
+      "ood_similarity": 0.7472
+    },
+    {
+      "expected_class": "Apple___healthy",
+      "status": "ok",
+      "crop": "Apple",
+      "disease": "Healthy",
+      "confidence": 99.99,
+      "ood_similarity": 0.7867
+    },
+    {
+      "expected_class": "Corn_(maize)___Common_rust_",
+      "status": "ok",
+      "crop": "Corn (Maize)",
+      "disease": "Common rust",
+      "confidence": 100.0,
+      "ood_similarity": 0.7239
+    },
+    {
+      "expected_class": "Corn_(maize)___healthy",
+      "status": "ok",
+      "crop": "Corn (Maize)",
+      "disease": "Healthy",
+      "confidence": 100.0,
+      "ood_similarity": 0.7579
+    },
+    {
+      "expected_class": "Grape___Black_rot",
+      "status": "ok",
+      "crop": "Grape",
+      "disease": "Grape black rot",
+      "confidence": 99.74,
+      "ood_similarity": 0.7791
+    },
+    {
+      "expected_class": "Grape___healthy",
+      "status": "ok",
+      "crop": "Grape",
+      "disease": "Healthy",
+      "confidence": 99.58,
+      "ood_similarity": 0.7882
+    }
+  ],
+  "leaf_by_perturbation": {
+    "original": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "exif_rot90": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "portrait_9_16": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "low_light": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "bright_daylight": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "zoomed_out_dist": {
+      "tested": 10,
+      "ok_or_crop_hits": 8,
+      "exact_ok_hits": 6,
+      "uncertain": 2
+    },
+    "res_160": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    },
+    "res_1080": {
+      "tested": 10,
+      "ok_or_crop_hits": 10,
+      "exact_ok_hits": 10,
+      "uncertain": 0
+    }
+  },
+  "produce_originals": [
+    {
+      "expected_class": "Potato__Healthy",
+      "file": "freshPotato (169).jpg",
+      "status": "ok",
+      "produce": "Potato",
+      "condition": "Healthy",
+      "confidence": 99.1,
+      "ood_similarity": 0.6792
+    },
+    {
+      "expected_class": "Potato__Rotten",
+      "file": "rottenPotato (151).jpg",
+      "status": "ok",
+      "produce": "Potato",
+      "condition": "Rotten",
+      "confidence": 80.53,
+      "ood_similarity": 0.6592
+    },
+    {
+      "expected_class": "Tomato__Healthy",
+      "file": "freshTomato (111).jpg",
+      "status": "ok",
+      "produce": "Tomato",
+      "condition": "Healthy",
+      "confidence": 98.35,
+      "ood_similarity": 0.6732
+    },
+    {
+      "expected_class": "Tomato__Rotten",
+      "file": "rottenTomato (223).jpg",
+      "status": "ok",
+      "produce": "Tomato",
+      "condition": "Rotten",
+      "confidence": 94.82,
+      "ood_similarity": 0.7578
+    },
+    {
+      "expected_class": "Apple__Healthy",
+      "file": "FreshApple (137).jpg",
+      "status": "ok",
+      "produce": "Apple",
+      "condition": "Healthy",
+      "confidence": 93.49,
+      "ood_similarity": 0.6786
+    },
+    {
+      "expected_class": "Apple__Rotten",
+      "file": "Screen Shot 2018-06-07 at 2.20.29 PM.png",
+      "status": "ok",
+      "produce": "Apple",
+      "condition": "Rotten",
+      "confidence": 96.18,
+      "ood_similarity": 0.7124
+    },
+    {
+      "expected_class": "Orange__Healthy",
+      "file": "Screen Shot 2018-06-12 at 11.58.18 PM.png",
+      "status": "ok",
+      "produce": "Orange",
+      "condition": "Healthy",
+      "confidence": 91.09,
+      "ood_similarity": 0.7096
+    },
+    {
+      "expected_class": "Orange__Rotten",
+      "file": "Screen Shot 2018-06-12 at 11.28.17 PM.png",
+      "status": "ok",
+      "produce": "Orange",
+      "condition": "Rotten",
+      "confidence": 95.73,
+      "ood_similarity": 0.7752
+    }
+  ],
+  "produce_by_perturbation": {
+    "original": {
+      "tested": 8,
+      "ok_hits": 8,
+      "exact_ok_hits": 8,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "exif_rot90": {
+      "tested": 8,
+      "ok_hits": 8,
+      "exact_ok_hits": 8,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "portrait_9_16": {
+      "tested": 8,
+      "ok_hits": 8,
+      "exact_ok_hits": 8,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "low_light": {
+      "tested": 8,
+      "ok_hits": 8,
+      "exact_ok_hits": 8,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "bright_daylight": {
+      "tested": 8,
+      "ok_hits": 7,
+      "exact_ok_hits": 7,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "zoomed_out_dist": {
+      "tested": 8,
+      "ok_hits": 7,
+      "exact_ok_hits": 7,
+      "uncertain": 1,
+      "rejected": 0
+    },
+    "res_160": {
+      "tested": 8,
+      "ok_hits": 7,
+      "exact_ok_hits": 7,
+      "uncertain": 0,
+      "rejected": 0
+    },
+    "res_1080": {
+      "tested": 8,
+      "ok_hits": 8,
+      "exact_ok_hits": 8,
+      "uncertain": 0,
+      "rejected": 0
+    }
+  },
+  "real_external_samples": [
+    {
+      "sample": "smartphone_orange_fruit",
+      "leaf_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "crop": null,
+        "ood": 0.4731
+      },
+      "produce_mode": {
+        "status": "uncertain",
+        "reason_code": "low_produce_confidence",
+        "produce": null,
+        "condition": null,
+        "ood": 0.6199
+      }
+    },
+    {
+      "sample": "smartphone_ui_screenshot",
+      "leaf_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "crop": null,
+        "ood": 0.4346
+      },
+      "produce_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "produce": null,
+        "condition": null,
+        "ood": 0.373
+      }
+    },
+    {
+      "sample": "field_rice_brown_spot",
+      "leaf_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "crop": null,
+        "ood": 0.5263
+      },
+      "produce_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "produce": null,
+        "condition": null,
+        "ood": 0.5055
+      }
+    },
+    {
+      "sample": "field_wheat_yellow_rust",
+      "leaf_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "crop": null,
+        "ood": 0.4733
+      },
+      "produce_mode": {
+        "status": "uncertain",
+        "reason_code": "out_of_distribution",
+        "produce": null,
+        "condition": null,
+        "ood": 0.4387
+      }
+    }
+  ]
+}

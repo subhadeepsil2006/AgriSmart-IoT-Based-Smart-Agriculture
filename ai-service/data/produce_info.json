@@ -1,0 +1,596 @@
+{
+  "disclaimer": "This result comes from a visual AI classifier trained to distinguish Fresh/Healthy vs. Rotten surface appearance on produce images. It assesses visible condition only and is not a laboratory pathogen or food-safety test.",
+  "healthy_message": "This produce item appears healthy and fresh based on visible surface features.",
+  "produces": {
+    "Apple": {
+      "key": "Apple",
+      "display": "Apple",
+      "limitation": "Apple classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Banana": {
+      "key": "Banana",
+      "display": "Banana",
+      "limitation": "Banana classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Bellpepper": {
+      "key": "Bellpepper",
+      "display": "Bell Pepper",
+      "limitation": "Bell Pepper classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Carrot": {
+      "key": "Carrot",
+      "display": "Carrot",
+      "limitation": "Carrot classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Cucumber": {
+      "key": "Cucumber",
+      "display": "Cucumber",
+      "limitation": "Cucumber classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Grape": {
+      "key": "Grape",
+      "display": "Grape",
+      "limitation": "Grape classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Guava": {
+      "key": "Guava",
+      "display": "Guava",
+      "limitation": "Guava classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Jujube": {
+      "key": "Jujube",
+      "display": "Jujube",
+      "limitation": "Jujube classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Mango": {
+      "key": "Mango",
+      "display": "Mango",
+      "limitation": "Mango classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Orange": {
+      "key": "Orange",
+      "display": "Orange",
+      "limitation": "Orange classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Pomegranate": {
+      "key": "Pomegranate",
+      "display": "Pomegranate",
+      "limitation": "Pomegranate classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Potato": {
+      "key": "Potato",
+      "display": "Potato",
+      "limitation": "Potato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Strawberry": {
+      "key": "Strawberry",
+      "display": "Strawberry",
+      "limitation": "Strawberry classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Tomato": {
+      "key": "Tomato",
+      "display": "Tomato",
+      "limitation": "Tomato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    }
+  },
+  "classes": {
+    "Apple__Healthy": {
+      "class_name": "Apple__Healthy",
+      "produce_key": "Apple",
+      "produce": "Apple",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Apple shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Firm, smooth skin without dark sunken rot spots or mold growth.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Inspect calyx/stem end for hidden bruising before cold storage at 1-4 C.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Apple. Inspect calyx/stem end for hidden bruising before cold storage at 1-4 C.",
+      "limitation": "Apple classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Apple__Rotten": {
+      "class_name": "Apple__Rotten",
+      "produce_key": "Apple",
+      "produce": "Apple",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Apple (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Firm, smooth skin without dark sunken rot spots or mold growth."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Inspect calyx/stem end for hidden bruising before cold storage at 1-4 C.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Apple. Isolate from healthy produce to prevent spoilage spread. Inspect calyx/stem end for hidden bruising before cold storage at 1-4 C.",
+      "limitation": "Apple classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Banana__Healthy": {
+      "class_name": "Banana__Healthy",
+      "produce_key": "Banana",
+      "produce": "Banana",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Banana shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Even peel color with natural ripening speckles only; no wet blackening or split fungal mats.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Store above 13 C to prevent chill browning; keep separate from ethylene-sensitive produce.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Banana. Store above 13 C to prevent chill browning; keep separate from ethylene-sensitive produce.",
+      "limitation": "Banana classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Banana__Rotten": {
+      "class_name": "Banana__Rotten",
+      "produce_key": "Banana",
+      "produce": "Banana",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Banana (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Even peel color with natural ripening speckles only; no wet blackening or split fungal mats."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Store above 13 C to prevent chill browning; keep separate from ethylene-sensitive produce.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Banana. Isolate from healthy produce to prevent spoilage spread. Store above 13 C to prevent chill browning; keep separate from ethylene-sensitive produce.",
+      "limitation": "Banana classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Bellpepper__Healthy": {
+      "class_name": "Bellpepper__Healthy",
+      "produce_key": "Bellpepper",
+      "produce": "Bell Pepper",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Bell Pepper shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Glossy, taut skin and green firm calyx without water-soaked soft lesions.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Keep refrigerated dry; remove any pepper showing sunken soft watery patches.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Bell Pepper. Keep refrigerated dry; remove any pepper showing sunken soft watery patches.",
+      "limitation": "Bell Pepper classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Bellpepper__Rotten": {
+      "class_name": "Bellpepper__Rotten",
+      "produce_key": "Bellpepper",
+      "produce": "Bell Pepper",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Bell Pepper (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Glossy, taut skin and green firm calyx without water-soaked soft lesions."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Keep refrigerated dry; remove any pepper showing sunken soft watery patches.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Bell Pepper. Isolate from healthy produce to prevent spoilage spread. Keep refrigerated dry; remove any pepper showing sunken soft watery patches.",
+      "limitation": "Bell Pepper classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Carrot__Healthy": {
+      "class_name": "Carrot__Healthy",
+      "produce_key": "Carrot",
+      "produce": "Carrot",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Carrot shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Bright orange firm root surface without slimy bacterial soft rot or white mold.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Trim tops, brush off soil, and keep cool at high humidity in perforated bags.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Carrot. Trim tops, brush off soil, and keep cool at high humidity in perforated bags.",
+      "limitation": "Carrot classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Carrot__Rotten": {
+      "class_name": "Carrot__Rotten",
+      "produce_key": "Carrot",
+      "produce": "Carrot",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Carrot (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Bright orange firm root surface without slimy bacterial soft rot or white mold."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Trim tops, brush off soil, and keep cool at high humidity in perforated bags.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Carrot. Isolate from healthy produce to prevent spoilage spread. Trim tops, brush off soil, and keep cool at high humidity in perforated bags.",
+      "limitation": "Carrot classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Cucumber__Healthy": {
+      "class_name": "Cucumber__Healthy",
+      "produce_key": "Cucumber",
+      "produce": "Cucumber",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Cucumber shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Firm green rind without mushy ends, yellowing decay, or water-soaked spots.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Keep at 10-12 C dry; do not store sealed wet cucumbers with ripening tomatoes/apples.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Cucumber. Keep at 10-12 C dry; do not store sealed wet cucumbers with ripening tomatoes/apples.",
+      "limitation": "Cucumber classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Cucumber__Rotten": {
+      "class_name": "Cucumber__Rotten",
+      "produce_key": "Cucumber",
+      "produce": "Cucumber",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Cucumber (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Firm green rind without mushy ends, yellowing decay, or water-soaked spots."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Keep at 10-12 C dry; do not store sealed wet cucumbers with ripening tomatoes/apples.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Cucumber. Isolate from healthy produce to prevent spoilage spread. Keep at 10-12 C dry; do not store sealed wet cucumbers with ripening tomatoes/apples.",
+      "limitation": "Cucumber classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Grape__Healthy": {
+      "class_name": "Grape__Healthy",
+      "produce_key": "Grape",
+      "produce": "Grape",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Grape shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Plump berries securely attached to green stems without shriveled moldy clusters.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Remove split or mold-spotted berries immediately so decay does not spread across the bunch.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Grape. Remove split or mold-spotted berries immediately so decay does not spread across the bunch.",
+      "limitation": "Grape classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Grape__Rotten": {
+      "class_name": "Grape__Rotten",
+      "produce_key": "Grape",
+      "produce": "Grape",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Grape (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Plump berries securely attached to green stems without shriveled moldy clusters."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Remove split or mold-spotted berries immediately so decay does not spread across the bunch.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Grape. Isolate from healthy produce to prevent spoilage spread. Remove split or mold-spotted berries immediately so decay does not spread across the bunch.",
+      "limitation": "Grape classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Guava__Healthy": {
+      "class_name": "Guava__Healthy",
+      "produce_key": "Guava",
+      "produce": "Guava",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Guava shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Intact green-to-yellow skin without bruised brown sunken rot or fruit-fly punctures.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Sort ripe fruits gently into single layers; refrigerate promptly after ripening.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Guava. Sort ripe fruits gently into single layers; refrigerate promptly after ripening.",
+      "limitation": "Guava classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Guava__Rotten": {
+      "class_name": "Guava__Rotten",
+      "produce_key": "Guava",
+      "produce": "Guava",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Guava (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Intact green-to-yellow skin without bruised brown sunken rot or fruit-fly punctures."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Sort ripe fruits gently into single layers; refrigerate promptly after ripening.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Guava. Isolate from healthy produce to prevent spoilage spread. Sort ripe fruits gently into single layers; refrigerate promptly after ripening.",
+      "limitation": "Guava classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Jujube__Healthy": {
+      "class_name": "Jujube__Healthy",
+      "produce_key": "Jujube",
+      "produce": "Jujube",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Jujube shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Smooth glossy skin (green to reddish-brown) without wrinkled fermentation or dark mold.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Keep clean and dry; discard bruised or split jujubes early during sorting.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Jujube. Keep clean and dry; discard bruised or split jujubes early during sorting.",
+      "limitation": "Jujube classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Jujube__Rotten": {
+      "class_name": "Jujube__Rotten",
+      "produce_key": "Jujube",
+      "produce": "Jujube",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Jujube (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Smooth glossy skin (green to reddish-brown) without wrinkled fermentation or dark mold."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Keep clean and dry; discard bruised or split jujubes early during sorting.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Jujube. Isolate from healthy produce to prevent spoilage spread. Keep clean and dry; discard bruised or split jujubes early during sorting.",
+      "limitation": "Jujube classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Mango__Healthy": {
+      "class_name": "Mango__Healthy",
+      "produce_key": "Mango",
+      "produce": "Mango",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Mango shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Smooth taut skin without weeping anthracnose-like black ooze, sour odor, or sunken decay.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Sort out bruised fruit before packing; store ripe fruit chilled and inspect stem ends.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Mango. Sort out bruised fruit before packing; store ripe fruit chilled and inspect stem ends.",
+      "limitation": "Mango classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Mango__Rotten": {
+      "class_name": "Mango__Rotten",
+      "produce_key": "Mango",
+      "produce": "Mango",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Mango (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Smooth taut skin without weeping anthracnose-like black ooze, sour odor, or sunken decay."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Sort out bruised fruit before packing; store ripe fruit chilled and inspect stem ends.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Mango. Isolate from healthy produce to prevent spoilage spread. Sort out bruised fruit before packing; store ripe fruit chilled and inspect stem ends.",
+      "limitation": "Mango classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Orange__Healthy": {
+      "class_name": "Orange__Healthy",
+      "produce_key": "Orange",
+      "produce": "Orange",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Orange shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Firm citrus peel without blue-green powdery mold, soft mushy collapse, or sour exudate.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Isolate any moldy orange immediately because Penicillium spores spread rapidly in crates.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Orange. Isolate any moldy orange immediately because Penicillium spores spread rapidly in crates.",
+      "limitation": "Orange classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Orange__Rotten": {
+      "class_name": "Orange__Rotten",
+      "produce_key": "Orange",
+      "produce": "Orange",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Orange (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Firm citrus peel without blue-green powdery mold, soft mushy collapse, or sour exudate."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Isolate any moldy orange immediately because Penicillium spores spread rapidly in crates.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Orange. Isolate from healthy produce to prevent spoilage spread. Isolate any moldy orange immediately because Penicillium spores spread rapidly in crates.",
+      "limitation": "Orange classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Pomegranate__Healthy": {
+      "class_name": "Pomegranate__Healthy",
+      "produce_key": "Pomegranate",
+      "produce": "Pomegranate",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Pomegranate shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Intact leathery rind without cracked blackened core rot or fungal fuzz on crowns.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Inspect splits and crown cavities carefully; store dry in well-ventilated cool conditions.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Pomegranate. Inspect splits and crown cavities carefully; store dry in well-ventilated cool conditions.",
+      "limitation": "Pomegranate classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Pomegranate__Rotten": {
+      "class_name": "Pomegranate__Rotten",
+      "produce_key": "Pomegranate",
+      "produce": "Pomegranate",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Pomegranate (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Intact leathery rind without cracked blackened core rot or fungal fuzz on crowns."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Inspect splits and crown cavities carefully; store dry in well-ventilated cool conditions.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Pomegranate. Isolate from healthy produce to prevent spoilage spread. Inspect splits and crown cavities carefully; store dry in well-ventilated cool conditions.",
+      "limitation": "Pomegranate classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Potato__Healthy": {
+      "class_name": "Potato__Healthy",
+      "produce_key": "Potato",
+      "produce": "Potato",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Potato shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Dry firm tuber skin without wet foul-smelling soft rot, shriveled dry rot, or greening.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Store in a cool, dark, airy place; immediately discard wet rotting tubers to protect the bin.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Potato. Store in a cool, dark, airy place; immediately discard wet rotting tubers to protect the bin.",
+      "limitation": "Potato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Potato__Rotten": {
+      "class_name": "Potato__Rotten",
+      "produce_key": "Potato",
+      "produce": "Potato",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Potato (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Dry firm tuber skin without wet foul-smelling soft rot, shriveled dry rot, or greening."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Store in a cool, dark, airy place; immediately discard wet rotting tubers to protect the bin.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Potato. Isolate from healthy produce to prevent spoilage spread. Store in a cool, dark, airy place; immediately discard wet rotting tubers to protect the bin.",
+      "limitation": "Potato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Strawberry__Healthy": {
+      "class_name": "Strawberry__Healthy",
+      "produce_key": "Strawberry",
+      "produce": "Strawberry",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Strawberry shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Bright intact berries with fresh green caps and no gray fuzzy mold or bruised leakage.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Sort before cooling and discard crushed/moldy berries immediately; wash only just before use.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Strawberry. Sort before cooling and discard crushed/moldy berries immediately; wash only just before use.",
+      "limitation": "Strawberry classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Strawberry__Rotten": {
+      "class_name": "Strawberry__Rotten",
+      "produce_key": "Strawberry",
+      "produce": "Strawberry",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Strawberry (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Bright intact berries with fresh green caps and no gray fuzzy mold or bruised leakage."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Sort before cooling and discard crushed/moldy berries immediately; wash only just before use.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Strawberry. Isolate from healthy produce to prevent spoilage spread. Sort before cooling and discard crushed/moldy berries immediately; wash only just before use.",
+      "limitation": "Strawberry classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Tomato__Healthy": {
+      "class_name": "Tomato__Healthy",
+      "produce_key": "Tomato",
+      "produce": "Tomato",
+      "condition": "Healthy",
+      "is_healthy": true,
+      "summary": "Tomato shows healthy, fresh surface characteristics with no obvious rot.",
+      "visible_indicators": [
+        "Smooth taut skin without cracked weeping rot, dark sunken lesions, or white/gray mold.",
+        "No prominent dark, water-soaked, slimy, or fuzzy mold areas visible on captured side."
+      ],
+      "handling_guidance": [
+        "Keep stems dry and sort out bruised or leaking tomatoes to prevent cross-contamination.",
+        "Inspect all sides visually because internal decay or opposite-side bruising may not appear in one photo."
+      ],
+      "advice": "Fresh visual condition for Tomato. Keep stems dry and sort out bruised or leaking tomatoes to prevent cross-contamination.",
+      "limitation": "Tomato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    },
+    "Tomato__Rotten": {
+      "class_name": "Tomato__Rotten",
+      "produce_key": "Tomato",
+      "produce": "Tomato",
+      "condition": "Rotten",
+      "is_healthy": false,
+      "summary": "Visible spoilage / rotten condition detected on Tomato (general visual condition only, not a pathogen diagnosis).",
+      "visible_indicators": [
+        "Visual surface discoloration, bruising, sunken tissue softening, or mold-like decay patterns.",
+        "Differs from fresh standard: Smooth taut skin without cracked weeping rot, dark sunken lesions, or white/gray mold."
+      ],
+      "handling_guidance": [
+        "Separate this item from healthy produce immediately to reduce spoilage spread during storage or transport.",
+        "Keep stems dry and sort out bruised or leaking tomatoes to prevent cross-contamination.",
+        "Do not consume produce with extensive rot or mold; trim or discard affected items per food-safety practice."
+      ],
+      "advice": "Visible rot/spoilage indicators detected on Tomato. Isolate from healthy produce to prevent spoilage spread. Keep stems dry and sort out bruised or leaking tomatoes to prevent cross-contamination.",
+      "limitation": "Tomato classification checks general Healthy/Fresh vs. Rotten visual surface condition only \u2014 it does not diagnose specific biological pathogens."
+    }
+  }
+}

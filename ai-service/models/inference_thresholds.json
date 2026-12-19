@@ -1,0 +1,11 @@
+{
+  "crop_min": 0.75,
+  "conf_min": 0.65,
+  "margin_min": 0.15,
+  "ood_cos_min": 0.58,
+  "quality": {
+    "blur_laplacian_var_min": 4.0,
+    "dark_mean_max": 6.0,
+    "bright_saturated_frac_max": 0.45
+  }
+}

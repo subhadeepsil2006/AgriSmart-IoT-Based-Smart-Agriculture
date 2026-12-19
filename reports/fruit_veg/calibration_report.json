@@ -1,0 +1,117 @@
+{
+  "val_cos1280_p01": 0.5486,
+  "val_cos1280_p05": 0.6123,
+  "val_cos1280_median": 0.7399,
+  "ood_probes_tested": 118,
+  "ood_cos1280_median": 0.5083,
+  "ood_cos1280_p95": 0.5958,
+  "ood_auroc": 0.9918,
+  "selected_ood_cos_min": 0.58,
+  "val_id_keep_rate": 0.9738,
+  "ood_catch_rate": 0.9153,
+  "ood_sweep": [
+    {
+      "thr": 0.42,
+      "id_keep": 1.0,
+      "ood_catch": 0.0339
+    },
+    {
+      "thr": 0.44,
+      "id_keep": 1.0,
+      "ood_catch": 0.0593
+    },
+    {
+      "thr": 0.46,
+      "id_keep": 0.9993,
+      "ood_catch": 0.1186
+    },
+    {
+      "thr": 0.48,
+      "id_keep": 0.9993,
+      "ood_catch": 0.2203
+    },
+    {
+      "thr": 0.5,
+      "id_keep": 0.9978,
+      "ood_catch": 0.4237
+    },
+    {
+      "thr": 0.52,
+      "id_keep": 0.996,
+      "ood_catch": 0.6102
+    },
+    {
+      "thr": 0.54,
+      "id_keep": 0.9928,
+      "ood_catch": 0.7458
+    },
+    {
+      "thr": 0.56,
+      "id_keep": 0.9871,
+      "ood_catch": 0.8305
+    },
+    {
+      "thr": 0.58,
+      "id_keep": 0.9738,
+      "ood_catch": 0.9153
+    },
+    {
+      "thr": 0.6,
+      "id_keep": 0.9605,
+      "ood_catch": 0.9576
+    },
+    {
+      "thr": 0.62,
+      "id_keep": 0.9379,
+      "ood_catch": 0.9746
+    },
+    {
+      "thr": 0.64,
+      "id_keep": 0.9034,
+      "ood_catch": 1.0
+    },
+    {
+      "thr": 0.66,
+      "id_keep": 0.8509,
+      "ood_catch": 1.0
+    }
+  ],
+  "confidence_sweep": [
+    {
+      "produce_min": 0.65,
+      "conf_min": 0.6,
+      "coverage": 0.9479,
+      "ok_accuracy": 0.9932
+    },
+    {
+      "produce_min": 0.65,
+      "conf_min": 0.65,
+      "coverage": 0.9443,
+      "ok_accuracy": 0.9939
+    },
+    {
+      "produce_min": 0.7,
+      "conf_min": 0.6,
+      "coverage": 0.9415,
+      "ok_accuracy": 0.9935
+    },
+    {
+      "produce_min": 0.7,
+      "conf_min": 0.65,
+      "coverage": 0.9404,
+      "ok_accuracy": 0.9939
+    },
+    {
+      "produce_min": 0.75,
+      "conf_min": 0.6,
+      "coverage": 0.926,
+      "ok_accuracy": 0.995
+    },
+    {
+      "produce_min": 0.75,
+      "conf_min": 0.65,
+      "coverage": 0.9253,
+      "ok_accuracy": 0.9953
+    }
+  ]
+}

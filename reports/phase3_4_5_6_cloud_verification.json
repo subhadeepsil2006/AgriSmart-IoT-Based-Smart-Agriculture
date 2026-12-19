@@ -1,0 +1,92 @@
+{
+  "mongodb_atlas": {
+    "connected_on_boot": true
+  },
+  "auth": {
+    "unauth_history_status": 401,
+    "register_status": 201,
+    "bad_password_status": 400,
+    "login_status": 200,
+    "me_status": 200
+  },
+  "leaf_pipeline": {
+    "http_status": 200,
+    "elapsed_sec": 19.91,
+    "detectionMode": "leaf",
+    "status": "ok",
+    "crop": "Tomato",
+    "disease": "Tomato early blight",
+    "confidence": 96.3,
+    "modelConfigured": true,
+    "cloudinary_https": true,
+    "cloudinary_get_status": 200,
+    "cloudinary_get_bytes": 18746
+  },
+  "produce_pipeline": {
+    "http_status": 200,
+    "elapsed_sec": 7.39,
+    "detectionMode": "produce",
+    "status": "ok",
+    "crop": "Orange",
+    "condition": "Rotten",
+    "disease": "Rotten",
+    "confidence": 95.5,
+    "modelConfigured": true,
+    "cloudinary_https": true,
+    "cloudinary_get_status": 200,
+    "cloudinary_get_bytes": 13963
+  },
+  "history_and_patch": {
+    "history_count": 2,
+    "modes_persisted": [
+      "leaf",
+      "produce"
+    ],
+    "patch_status": 200,
+    "patch_persisted": true
+  },
+  "cloudinary": {
+    "configured_on_boot": true,
+    "leaf_url_retrieved": true,
+    "produce_url_retrieved": true
+  },
+  "error_handling": {
+    "missing_image_status": 400,
+    "patch_unknown_id_status": 404,
+    "proxy_invalid_type_status": 400,
+    "proxy_oversized_12mb_status": 413
+  },
+  "render_live": {
+    "render_backend_health_capacitor_cors": {
+      "status": 200,
+      "acao": "*",
+      "body_preview": "{\"status\":\"ok\",\"message\":\"Backend is running\",\"timestamp\":\"2026-12-14T17:20:38.580Z\"}"
+    },
+    "render_backend_health_local_cors": {
+      "status": 200,
+      "acao": "*",
+      "body_preview": "{\"status\":\"ok\",\"message\":\"Backend is running\",\"timestamp\":\"2026-12-14T17:20:39.021Z\"}"
+    },
+    "render_ai_healthz": {
+      "status": 200,
+      "acao": "*",
+      "body_preview": "{\"status\":\"ok\",\"model_loaded\":false,\"model\":\"plant_disease_mobilenetv2_phase3\",\"error\":null}"
+    },
+    "render_ai_crops": {
+      "status": 404,
+      "acao": "*",
+      "body_preview": "{\"detail\":\"Not Found\"}"
+    },
+    "render_ai_produce": {
+      "status": 404,
+      "acao": "*",
+      "body_preview": "{\"detail\":\"Not Found\"}"
+    }
+  },
+  "cleanup": {
+    "deletedUsers": 1,
+    "deletedCropImages": 2,
+    "deletedAnalyses": 2,
+    "deletedCloudinary": 2
+  }
+}

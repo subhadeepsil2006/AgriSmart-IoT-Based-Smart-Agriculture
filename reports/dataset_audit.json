@@ -1,0 +1,249 @@
+{
+  "num_classes_in_mapping": 38,
+  "split_sizes": {
+    "train": 43353,
+    "validation": 5474,
+    "test": 5478
+  },
+  "missing_files": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "classes_only_in_splits": [],
+  "classes_only_in_mapping": [],
+  "leakage": {
+    "train&validation_leaf_groups": 0,
+    "train&validation_paths": 0,
+    "train&test_leaf_groups": 0,
+    "train&test_paths": 0,
+    "validation&test_leaf_groups": 0,
+    "validation&test_paths": 0
+  },
+  "per_class_counts": {
+    "Apple___Apple_scab": {
+      "train": 497,
+      "validation": 76,
+      "test": 57
+    },
+    "Apple___Black_rot": {
+      "train": 502,
+      "validation": 53,
+      "test": 66
+    },
+    "Apple___Cedar_apple_rust": {
+      "train": 219,
+      "validation": 28,
+      "test": 28
+    },
+    "Apple___healthy": {
+      "train": 1321,
+      "validation": 161,
+      "test": 163
+    },
+    "Blueberry___healthy": {
+      "train": 1177,
+      "validation": 165,
+      "test": 160
+    },
+    "Cherry_(including_sour)___Powdery_mildew": {
+      "train": 850,
+      "validation": 104,
+      "test": 98
+    },
+    "Cherry_(including_sour)___healthy": {
+      "train": 687,
+      "validation": 84,
+      "test": 83
+    },
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+      "train": 411,
+      "validation": 51,
+      "test": 51
+    },
+    "Corn_(maize)___Common_rust_": {
+      "train": 954,
+      "validation": 119,
+      "test": 119
+    },
+    "Corn_(maize)___Northern_Leaf_Blight": {
+      "train": 789,
+      "validation": 98,
+      "test": 98
+    },
+    "Corn_(maize)___healthy": {
+      "train": 930,
+      "validation": 116,
+      "test": 116
+    },
+    "Grape___Black_rot": {
+      "train": 940,
+      "validation": 120,
+      "test": 120
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "train": 1103,
+      "validation": 140,
+      "test": 140
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "train": 860,
+      "validation": 108,
+      "test": 108
+    },
+    "Grape___healthy": {
+      "train": 339,
+      "validation": 42,
+      "test": 42
+    },
+    "Orange___Haunglongbing_(Citrus_greening)": {
+      "train": 4473,
+      "validation": 550,
+      "test": 484
+    },
+    "Peach___Bacterial_spot": {
+      "train": 1837,
+      "validation": 231,
+      "test": 229
+    },
+    "Peach___healthy": {
+      "train": 285,
+      "validation": 36,
+      "test": 39
+    },
+    "Pepper,_bell___Bacterial_spot": {
+      "train": 774,
+      "validation": 109,
+      "test": 114
+    },
+    "Pepper,_bell___healthy": {
+      "train": 1165,
+      "validation": 157,
+      "test": 156
+    },
+    "Potato___Early_blight": {
+      "train": 800,
+      "validation": 100,
+      "test": 100
+    },
+    "Potato___Late_blight": {
+      "train": 800,
+      "validation": 100,
+      "test": 100
+    },
+    "Potato___healthy": {
+      "train": 120,
+      "validation": 16,
+      "test": 16
+    },
+    "Raspberry___healthy": {
+      "train": 296,
+      "validation": 31,
+      "test": 44
+    },
+    "Soybean___healthy": {
+      "train": 4069,
+      "validation": 473,
+      "test": 548
+    },
+    "Squash___Powdery_mildew": {
+      "train": 1467,
+      "validation": 184,
+      "test": 184
+    },
+    "Strawberry___Leaf_scorch": {
+      "train": 863,
+      "validation": 119,
+      "test": 127
+    },
+    "Strawberry___healthy": {
+      "train": 360,
+      "validation": 48,
+      "test": 48
+    },
+    "Tomato___Bacterial_spot": {
+      "train": 1703,
+      "validation": 212,
+      "test": 212
+    },
+    "Tomato___Early_blight": {
+      "train": 801,
+      "validation": 100,
+      "test": 99
+    },
+    "Tomato___Late_blight": {
+      "train": 1518,
+      "validation": 203,
+      "test": 188
+    },
+    "Tomato___Leaf_Mold": {
+      "train": 760,
+      "validation": 96,
+      "test": 96
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "train": 1408,
+      "validation": 162,
+      "test": 201
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "train": 1340,
+      "validation": 168,
+      "test": 168
+    },
+    "Tomato___Target_Spot": {
+      "train": 1124,
+      "validation": 140,
+      "test": 140
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "train": 4266,
+      "validation": 554,
+      "test": 537
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "train": 299,
+      "validation": 37,
+      "test": 37
+    },
+    "Tomato___healthy": {
+      "train": 1246,
+      "validation": 183,
+      "test": 162
+    }
+  },
+  "crops_found": [
+    "Apple",
+    "Blueberry",
+    "Cherry_(including_sour)",
+    "Corn_(maize)",
+    "Grape",
+    "Orange",
+    "Peach",
+    "Pepper,_bell",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ],
+  "healthy_only_crops": [
+    "Blueberry",
+    "Raspberry",
+    "Soybean"
+  ],
+  "disease_only_crops": [
+    "Orange",
+    "Squash"
+  ],
+  "undecodable_images": 0,
+  "extra_folders_on_disk_not_in_mapping": [
+    "Rice___Brown_Spot",
+    "Rice___Healthy",
+    "Wheat___Healthy",
+    "Wheat___Yellow_Rust"
+  ],
+  "problems": [],
+  "status": "PASS"
+}

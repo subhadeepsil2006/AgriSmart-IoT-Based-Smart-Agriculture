@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive files
+serviceAccountKey.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

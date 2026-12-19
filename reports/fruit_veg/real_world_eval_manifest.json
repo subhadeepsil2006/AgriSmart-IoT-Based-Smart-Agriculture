@@ -1,0 +1,95 @@
+{
+  "description": "Strict held-out real-world smartphone and OOD evaluation suite for SmartAgri ProducePredictor. None of these user smartphone captures or test split files may ever be used for training.",
+  "samples": [
+    {
+      "id": "potato_0057_clean",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/potato_0057_clean.jpg",
+      "source": "Motorola Edge 60 Fusion camera preview crop (Screenshot_20261215-005721_AgriSmart.png)",
+      "expected_status": "ok",
+      "expected_produce": "Potato",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Exact failed target image: single yellow potato on blue-and-black striped bedsheet"
+    },
+    {
+      "id": "dec11_2011_potato",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/dec11_2011_potato.jpg",
+      "source": "Smartphone upload Dec 11 20:11",
+      "expected_status": "ok",
+      "expected_produce": "Potato",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Single potato in hand over patterned cloth"
+    },
+    {
+      "id": "sep28_potato",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/sep28_potato.jpg",
+      "source": "Smartphone upload Sep 28 11:46",
+      "expected_status": "ok",
+      "expected_produce": "Potato",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Single potato in hand"
+    },
+    {
+      "id": "dec14_2326_tomato",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/dec14_2326_tomato.jpg",
+      "source": "Motorola Edge 60 Fusion Dec 14 23:26",
+      "expected_status": "ok",
+      "expected_produce": "Tomato",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Previously passing real tomato on blue striped fabric"
+    },
+    {
+      "id": "dec14_1951_tomato_hand",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/dec14_1951_tomato_hand.jpg",
+      "source": "Motorola Edge 60 Fusion Dec 14 19:51",
+      "expected_status": "ok",
+      "expected_produce": "Tomato",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Real tomato held in hand"
+    },
+    {
+      "id": "dec14_1958_orange_green",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/dec14_1958_orange.jpg",
+      "source": "Motorola Edge 60 Fusion Dec 14 19:58",
+      "expected_status": "ok",
+      "expected_produce": "Orange",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Real green-yellow mandarin orange in hand"
+    },
+    {
+      "id": "media_orange_hand",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/.user_uploaded/media_1797258772021_d51c3306.jpg",
+      "source": "User uploaded orange in hand",
+      "expected_status": "ok",
+      "expected_produce": "Orange",
+      "expected_condition": "Healthy",
+      "held_out_eval_only": true,
+      "notes": "Real green-yellow mandarin orange in hand over blue striped background"
+    },
+    {
+      "id": "dec11_2015_bittergourd",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/dec11_2015_cucumber.jpg",
+      "source": "Smartphone upload Dec 11 20:15",
+      "expected_status": "uncertain",
+      "expected_produce": null,
+      "expected_condition": null,
+      "held_out_eval_only": true,
+      "notes": "Unsupported real bitter gourd (karela) in hand - must stay uncertain/rejected"
+    },
+    {
+      "id": "screenshot_0057",
+      "path": "C:/Users/susru/.gemini/antigravity/brain/58f22dad-b39e-4028-a7f2-65e16308b808/scratch/real_cam/Screenshot_20261215-005721_AgriSmart.png",
+      "source": "Android UI screenshot",
+      "expected_status": "uncertain",
+      "expected_produce": null,
+      "expected_condition": null,
+      "held_out_eval_only": true,
+      "notes": "App UI screenshot - must reject as OOD"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "elapsed_seconds": 1041.4,
+  "backbone": "MobileNetV2 (ImageNet weights, 224x224, frozen feature extractor + trainable BN/MLP head)",
+  "epochs_run": 45,
+  "train_samples": 21619,
+  "validation_samples": 2784,
+  "test_samples": 3110,
+  "validation_accuracy": 0.9749,
+  "validation_macro_f1": 0.9593,
+  "test_accuracy": 0.974,
+  "test_macro_f1": 0.9576,
+  "test_weighted_f1": 0.974,
+  "test_macro_precision": 0.9543,
+  "test_macro_recall": 0.9615,
+  "test_produce_category_accuracy": 0.9852,
+  "test_healthy_vs_rotten_accuracy": 0.9865,
+  "calibration": {
+    "val_cos1280_p01": 0.5486,
+    "val_cos1280_p05": 0.6123,
+    "val_cos1280_median": 0.7399,
+    "ood_probes_tested": 118,
+    "ood_cos1280_median": 0.5083,
+    "ood_cos1280_p95": 0.5958,
+    "ood_auroc": 0.9918,
+    "selected_ood_cos_min": 0.58,
+    "val_id_keep_rate": 0.9738,
+    "ood_catch_rate": 0.9153,
+    "ood_sweep": [
+      {
+        "thr": 0.42,
+        "id_keep": 1.0,
+        "ood_catch": 0.0339
+      },
+      {
+        "thr": 0.44,
+        "id_keep": 1.0,
+        "ood_catch": 0.0593
+      },
+      {
+        "thr": 0.46,
+        "id_keep": 0.9993,
+        "ood_catch": 0.1186
+      },
+      {
+        "thr": 0.48,
+        "id_keep": 0.9993,
+        "ood_catch": 0.2203
+      },
+      {
+        "thr": 0.5,
+        "id_keep": 0.9978,
+        "ood_catch": 0.4237
+      },
+      {
+        "thr": 0.52,
+        "id_keep": 0.996,
+        "ood_catch": 0.6102
+      },
+      {
+        "thr": 0.54,
+        "id_keep": 0.9928,
+        "ood_catch": 0.7458
+      },
+      {
+        "thr": 0.56,
+        "id_keep": 0.9871,
+        "ood_catch": 0.8305
+      },
+      {
+        "thr": 0.58,
+        "id_keep": 0.9738,
+        "ood_catch": 0.9153
+      },
+      {
+        "thr": 0.6,
+        "id_keep": 0.9605,
+        "ood_catch": 0.9576
+      },
+      {
+        "thr": 0.62,
+        "id_keep": 0.9379,
+        "ood_catch": 0.9746
+      },
+      {
+        "thr": 0.64,
+        "id_keep": 0.9034,
+        "ood_catch": 1.0
+      },
+      {
+        "thr": 0.66,
+        "id_keep": 0.8509,
+        "ood_catch": 1.0
+      }
+    ],
+    "confidence_sweep": [
+      {
+        "produce_min": 0.65,
+        "conf_min": 0.6,
+        "coverage": 0.9479,
+        "ok_accuracy": 0.9932
+      },
+      {
+        "produce_min": 0.65,
+        "conf_min": 0.65,
+        "coverage": 0.9443,
+        "ok_accuracy": 0.9939
+      },
+      {
+        "produce_min": 0.7,
+        "conf_min": 0.6,
+        "coverage": 0.9415,
+        "ok_accuracy": 0.9935
+      },
+      {
+        "produce_min": 0.7,
+        "conf_min": 0.65,
+        "coverage": 0.9404,
+        "ok_accuracy": 0.9939
+      },
+      {
+        "produce_min": 0.75,
+        "conf_min": 0.6,
+        "coverage": 0.926,
+        "ok_accuracy": 0.995
+      },
+      {
+        "produce_min": 0.75,
+        "conf_min": 0.65,
+        "coverage": 0.9253,
+        "ok_accuracy": 0.9953
+      }
+    ]
+  },
+  "per_class_test": [
+    {
+      "class_name": "Apple__Healthy",
+      "precision": 0.9603,
+      "recall": 0.9959,
+      "f1": 0.9778,
+      "support": 243
+    },
+    {
+      "class_name": "Apple__Rotten",
+      "precision": 0.9889,
+      "recall": 0.966,
+      "f1": 0.9773,
+      "support": 647
+    },
+    {
+      "class_name": "Banana__Healthy",
+      "precision": 0.995,
+      "recall": 1.0,
+      "f1": 0.9975,
+      "support": 200
+    },
+    {
+      "class_name": "Banana__Rotten",
+      "precision": 0.9929,
+      "recall": 0.9964,
+      "f1": 0.9946,
+      "support": 279
+    },
+    {
+      "class_name": "Bellpepper__Healthy",
+      "precision": 0.9836,
+      "recall": 1.0,
+      "f1": 0.9917,
+      "support": 60
+    },
+    {
+      "class_name": "Bellpepper__Rotten",
+      "precision": 0.8909,
+      "recall": 0.875,
+      "f1": 0.8829,
+      "support": 56
+    },
+    {
+      "class_name": "Carrot__Healthy",
+      "precision": 0.9688,
+      "recall": 0.9841,
+      "f1": 0.9764,
+      "support": 63
+    },
+    {
+      "class_name": "Carrot__Rotten",
+      "precision": 0.9245,
+      "recall": 0.9608,
+      "f1": 0.9423,
+      "support": 51
+    },
+    {
+      "class_name": "Cucumber__Healthy",
+      "precision": 0.95,
+      "recall": 0.9661,
+      "f1": 0.958,
+      "support": 59
+    },
+    {
+      "class_name": "Cucumber__Rotten",
+      "precision": 0.9483,
+      "recall": 0.9322,
+      "f1": 0.9402,
+      "support": 59
+    },
+    {
+      "class_name": "Grape__Healthy",
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "support": 20
+    },
+    {
+      "class_name": "Grape__Rotten",
+      "precision": 0.9048,
+      "recall": 0.95,
+      "f1": 0.9268,
+      "support": 20
+    },
+    {
+      "class_name": "Guava__Healthy",
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1": 0.9756,
+      "support": 20
+    },
+    {
+      "class_name": "Guava__Rotten",
+      "precision": 0.8947,
+      "recall": 0.85,
+      "f1": 0.8718,
+      "support": 20
+    },
+    {
+      "class_name": "Jujube__Healthy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "class_name": "Jujube__Rotten",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "support": 20
+    },
+    {
+      "class_name": "Mango__Healthy",
+      "precision": 0.993,
+      "recall": 0.986,
+      "f1": 0.9895,
+      "support": 143
+    },
+    {
+      "class_name": "Mango__Rotten",
+      "precision": 0.9821,
+      "recall": 0.9375,
+      "f1": 0.9593,
+      "support": 176
+    },
+    {
+      "class_name": "Orange__Healthy",
+      "precision": 1.0,
+      "recall": 0.9854,
+      "f1": 0.9926,
+      "support": 205
+    },
+    {
+      "class_name": "Orange__Rotten",
+      "precision": 0.9729,
+      "recall": 0.9954,
+      "f1": 0.984,
+      "support": 216
+    },
+    {
+      "class_name": "Pomegranate__Healthy",
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1": 0.95,
+      "support": 20
+    },
+    {
+      "class_name": "Pomegranate__Rotten",
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1": 0.9524,
+      "support": 20
+    },
+    {
+      "class_name": "Potato__Healthy",
+      "precision": 0.8939,
+      "recall": 0.9672,
+      "f1": 0.9291,
+      "support": 61
+    },
+    {
+      "class_name": "Potato__Rotten",
+      "precision": 0.8136,
+      "recall": 0.8571,
+      "f1": 0.8348,
+      "support": 56
+    },
+    {
+      "class_name": "Strawberry__Healthy",
+      "precision": 0.9922,
+      "recall": 1.0,
+      "f1": 0.9961,
+      "support": 127
+    },
+    {
+      "class_name": "Strawberry__Rotten",
+      "precision": 0.9923,
+      "recall": 0.9847,
+      "f1": 0.9885,
+      "support": 131
+    },
+    {
+      "class_name": "Tomato__Healthy",
+      "precision": 0.9836,
+      "recall": 0.9836,
+      "f1": 0.9836,
+      "support": 61
+    },
+    {
+      "class_name": "Tomato__Rotten",
+      "precision": 0.9818,
+      "recall": 0.9474,
+      "f1": 0.9643,
+      "support": 57
+    }
+  ]
+}

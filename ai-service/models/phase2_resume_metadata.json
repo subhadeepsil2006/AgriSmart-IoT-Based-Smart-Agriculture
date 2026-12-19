@@ -1,0 +1,9 @@
+{
+    "experiment": "phase2_resume",
+    "final_test_metrics": {
+        "accuracy": 0.92479008436203,
+        "macro_precision": 0.8974577260862078,
+        "macro_recall": 0.9119178145300088,
+        "macro_f1": 0.9024947787262603
+    }
+}

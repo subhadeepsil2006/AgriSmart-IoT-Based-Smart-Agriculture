@@ -1,0 +1,137 @@
+{
+  "ports": {
+    "ai_service": 8000,
+    "backend": 5000,
+    "frontend": 4173
+  },
+  "health": {
+    "ai_service": {
+      "status": "ok",
+      "model_loaded": false,
+      "model": "plant_disease_mobilenetv2_phase3",
+      "num_classes": 38,
+      "num_crops": 14,
+      "thresholds": null,
+      "error": null,
+      "produce_model_loaded": false,
+      "produce_model": "produce_mobilenetv2_healthy_rotten",
+      "produce_error": null
+    },
+    "backend": {
+      "status": "ok",
+      "message": "Backend is running",
+      "timestamp": "2026-12-14T17:23:59.956Z"
+    },
+    "frontend_status": 200,
+    "frontend_has_root": true
+  },
+  "proxy_predictions": {
+    "tomato_early_blight": {
+      "http_status": 200,
+      "status": "ok",
+      "reason_code": null,
+      "crop": "Tomato",
+      "disease": "Tomato early blight",
+      "confidence": 96.13,
+      "ood_similarity": 0.6995,
+      "limitation": null
+    },
+    "orange_hlb": {
+      "http_status": 200,
+      "status": "ok",
+      "reason_code": null,
+      "crop": "Orange",
+      "disease": "Huanglongbing (citrus greening)",
+      "confidence": 99.92,
+      "ood_similarity": 0.7245,
+      "limitation": "The training data contains only one orange class (Huanglongbing / citrus greening) and NO healthy orange class. A healthy orange leaf may therefore be wrongly flagged, so treat this result as a prompt for expert inspection, not a diagnosis."
+    },
+    "soybean_healthy": {
+      "http_status": 200,
+      "status": "ok",
+      "reason_code": null,
+      "crop": "Soybean",
+      "disease": "Healthy",
+      "confidence": 99.99,
+      "ood_similarity": 0.8227,
+      "limitation": "The training data contains only healthy soybean leaves, so this app cannot detect any soybean disease. 'Healthy' only means the leaf did not resemble any disease class the model knows."
+    },
+    "wheat_ood": {
+      "http_status": 200,
+      "status": "uncertain",
+      "reason_code": "out_of_distribution",
+      "crop": null,
+      "disease": null,
+      "confidence": 97.75,
+      "ood_similarity": 0.4733,
+      "limitation": null
+    },
+    "rice_ood": {
+      "http_status": 200,
+      "status": "uncertain",
+      "reason_code": "out_of_distribution",
+      "crop": null,
+      "disease": null,
+      "confidence": 65.32,
+      "ood_similarity": 0.5263,
+      "limitation": null
+    },
+    "smartphone_orange_fruit": {
+      "http_status": 200,
+      "status": "uncertain",
+      "reason_code": "out_of_distribution",
+      "crop": null,
+      "disease": null,
+      "confidence": 81.94,
+      "ood_similarity": 0.4731,
+      "limitation": null
+    },
+    "blurry_through_proxy": {
+      "http_status": 200,
+      "status": "rejected",
+      "reason_code": "too_blurry"
+    }
+  },
+  "produce_proxy_predictions": {
+    "apple_healthy": {
+      "http_status": 200,
+      "detection_mode": "produce",
+      "status": "uncertain",
+      "reason_code": "low_produce_confidence",
+      "produce": null,
+      "condition": null,
+      "confidence": 40.53,
+      "ood_similarity": 0.7563
+    },
+    "orange_rotten": {
+      "http_status": 200,
+      "detection_mode": "produce",
+      "status": "ok",
+      "reason_code": null,
+      "produce": "Orange",
+      "condition": "Rotten",
+      "confidence": 96.71,
+      "ood_similarity": 0.7702
+    },
+    "smartphone_orange_produce": {
+      "http_status": 200,
+      "detection_mode": "produce",
+      "status": "uncertain",
+      "reason_code": "low_produce_confidence",
+      "produce": null,
+      "condition": null,
+      "confidence": 20.01,
+      "ood_similarity": 0.6199
+    },
+    "leaf_sent_to_produce_ood": {
+      "http_status": 200,
+      "detection_mode": "produce",
+      "status": "uncertain",
+      "reason_code": "low_produce_confidence",
+      "produce": null,
+      "condition": null,
+      "confidence": 28.13,
+      "ood_similarity": 0.5908
+    }
+  }
+}
